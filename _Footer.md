@@ -1,1 +1,1 @@
-Bluetosis Wiki - Please select articles from the sidebar
+Bluetosis Wiki
