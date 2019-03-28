@@ -1,4 +1,6 @@
-Bluetosis firmware does NOT use QMK. Config file is QMK-compatible but does not support compound keys.
+Bluetosis firmware does NOT use QMK.
+
+Layout config looks QMK-compatible but does not support most of QMK features.
 
 QMK firwmare has massive incompatibility issues with ICCARM (IAR) that can't be fixed with preprocessor.
 So it's either a fully-GCC setup (armgcc and maybe uVision Keil) or patching QMK
