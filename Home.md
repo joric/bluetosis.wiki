@@ -6,6 +6,13 @@ People usually read uploading instructions first:
 
 You can also select articles from the sidebar.
 
+## Useful links
+
+* [My fork of the Mitosis repository (bonus documentation included)](https://github.com/joric/mitosis/tree/devel)
+* [Mitosis bluetooth firmware for SDK 11 (now deprecated)](https://github.com/joric/mitosis/tree/devel/mitosis-bluetooth)
+* [Reddit thread about Bluetosis](https://redd.it/91s4pu)
+* [Reddit thread about nRF5x QMK fork](https://redd.it/ava64y)
+
 ## Disclaimer
 
 Security is still limited to hardcoded 32-bit Gazell channel numbers (0x01020304 and 0x05060708, please change them in the code).
@@ -19,8 +26,4 @@ and wakes up on hardware interrupt (any key) so it should be fine.
 
 This firmware does NOT support QMK. See [nRF52 QMK fork](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) for nRF52-based keyboards ([my nRF51 fork](https://github.com/joric/qmk_firmware/commits/nrf52) is still in progress).
 
-* [My fork of the Mitosis repository (bonus documentation included)](https://github.com/joric/mitosis/tree/devel)
-* [Mitosis bluetooth firmware for SDK 11 (now deprecated)](https://github.com/joric/mitosis/tree/devel/mitosis-bluetooth)
-* [Reddit thread about Bluetosis](https://redd.it/91s4pu)
-* [Reddit thread about nRF5x QMK fork](https://redd.it/ava64y)
 
