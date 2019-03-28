@@ -2,6 +2,6 @@ Welcome to the bluetosis wiki!
 
 People usually read uploading instructions first:
 
-* [Uploading]
+* [Uploading](https://github.com/joric/bluetosis/wiki/Uploading)
 
 Please select article from the sidebar.
