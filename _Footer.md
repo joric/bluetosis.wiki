@@ -1,4 +1,4 @@
-# Useful links
+# References
 
 * [Mitosis bluetooth firmware for SDK 11 (now deprecated)](https://github.com/joric/mitosis/tree/devel/mitosis-bluetooth)
 * [Reddit thread about Bluetosis](https://redd.it/91s4pu)
