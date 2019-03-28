@@ -19,4 +19,8 @@ and wakes up on hardware interrupt (any key) so it should be fine.
 
 This firmware does NOT support QMK. See [nRF52 QMK fork](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) for nRF52-based keyboards ([my nRF51 fork](https://github.com/joric/qmk_firmware/commits/nrf52) is still in progress).
 
+# Useful links
 
+* [Mitosis bluetooth firmware for SDK 11 (now deprecated)](https://github.com/joric/mitosis/tree/devel/mitosis-bluetooth)
+* [Reddit thread about Bluetosis](https://redd.it/91s4pu)
+* [Reddit thread about nRF5x QMK fork](https://redd.it/ava64y)
