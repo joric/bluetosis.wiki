@@ -19,7 +19,7 @@ This is basically an [$1.80](https://www.aliexpress.com/item//32583160323.html) 
 that you can use as an ST-Link V2 replacement.
 Use Demonstrator GUI from ST-LINK and UART adapter (A9-RX, A10-TX),
 to flash the programmer firmware (Blackmagic) first (select 128K device, offset 0x08002000, hit Flash).
-Then update USB drivers with [zadig](https://zadig.akeo.ie/), hook up Mitosis board via SWD (A5 - SWCLK, B14 - SWDIO)
+Then update USB drivers with zadig, hook up Mitosis board via SWD (A5 - SWCLK, B14 - SWDIO)
 and upload production firmware like this (considering COM5 is the first virtual port):
 
 ```
