@@ -8,4 +8,4 @@
 * [Comet](https://github.com/satt99/comet46-hardware) by [/u/SaT99](https://www.reddit.com/user/SaT999) (Comet46 - split 40% wireless keyboard) ([Gallery](https://imgur.com/a/vs1W5qB)) ([Firmware](https://github.com/satt99/comet46-firmware)) ([Reddit](https://redd.it/8ykwjj))
 * [Redox Wireless](https://github.com/mattdibi/redox-keyboard/tree/master/redox-w) by [/u/TiaMaT102](https://www.reddit.com/user/TiaMaT102) (Redox Wireless a.k.a. codename Ultron) ([Reddit](https://www.reddit.com/r/MechanicalKeyboards/comments/9jwg0u/redox_codename_ultron/))
 * [Apoptosis](https://github.com/pseudoku/Apoptosis) by [/u/Pseudoku_](https://www.reddit.com/user/Pseudoku_) (44-keys Mitosis clone with staggering stagger) ([Reddit](https://www.reddit.com/r/MechanicalKeyboards/comments/9y0xyo/a_small_oddball_family/)) ([Image](https://i.redd.it/uok64wt73zy11.jpg))
-* [Jorian](https://github.com/joric/jorian)
+* [Jorian](https://github.com/joric/jorian) by [/u/iamjoric](https://www.reddit.com/user/iamjoric) (44-key 16-column wireless split keyboard in a 100x100 mm PCB) ([Pictures](https://imgur.com/a/ox6qtGx))
