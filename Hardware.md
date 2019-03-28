@@ -1,3 +1,5 @@
+Original Mitosis hardware and PCB repository: https://github.com/reversebias/mitosis-hardware
+
 ## Hardware
 
 * [ST-LINK/V2][stlink]: $2.54, had in stock (you can also use [$1.80](https://www.aliexpress.com/item//32583160323.html) STM32 board [instead](https://gojimmypi.blogspot.com/2017/07/BluePill-STM32F103-to-BlackMagic-Probe.html)).
@@ -19,8 +21,6 @@
 So, about $20 for a single keyboard.
 
 ### Mitosis PCB
-
-* Original Mitosis hardware and PCB repository: https://github.com/reversebias/mitosis-hardware
 
 Unused pins:
 
