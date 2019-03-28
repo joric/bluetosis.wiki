@@ -4,6 +4,8 @@ People usually read uploading instructions first:
 
 * [Uploading](https://github.com/joric/bluetosis/wiki/Uploading)
 
+You can also select articles from the sidebar.
+
 ## Disclaimer
 
 Security is still limited to hardcoded 32-bit Gazell channel numbers (0x01020304 and 0x05060708, please change them in the code).
@@ -16,5 +18,3 @@ Battery life was not really tested but the keyboard turns completely off after a
 and wakes up on hardware interrupt (any key) so it should be fine.
 
 This firmware does NOT support QMK. See [nRF52 QMK fork](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) for nRF52-based keyboards ([my nRF51 fork](https://github.com/joric/qmk_firmware/commits/nrf52) is still in progress).
-
-You can also select articles from the sidebar.
