@@ -1,3 +1,5 @@
+There are numerous Mitosis clones. Some of them implement diode matrix, some are not.
+
 * [Interphase](https://github.com/Durburz/interphase) (66 keys, diode matrix, voltage regulator, AAA battery) ([Reddit](https://redd.it/7ggeww))
 * [Meiosis](https://redd.it/7uasay) (also [Telophase](https://redd.it/7ruihw), [Helicase](https://redd.it/7zfj19) and [Centromere](https://redd.it/8qkib4), no source files available) ([Site](https://southpawdesign.net))
 * [Chimera](https://github.com/GlenPickle/Chimera) (also Chimera Ergo, Chimera Ortho, Chimera Ergo Mini and Chimera Ergo 42)
