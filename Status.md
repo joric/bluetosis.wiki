@@ -1,5 +1,3 @@
-## Status
-
 ### Works
 
 * Bluetooth and Gazell timesharing
