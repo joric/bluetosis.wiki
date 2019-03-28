@@ -65,8 +65,8 @@ Then update USB drivers with [zadig](https://zadig.akeo.ie/), hook up Mitosis bo
 and upload production firmware like this (considering COM5 is the first virtual port):
 
 ```
-arm-none-eabi-gdb --quiet --batch -ex "target extended-remote \\.\COM5" -ex "mon swdp_scan" ^
--ex "att 1" –ex "load nrf51822_xxac.hex" –ex kill
+arm-none-eabi-gdb --quiet --batch -ex "target extended-remote \\.\COM5" ^
+-ex "mon swdp_scan" -ex "att 1" –ex "load nrf51822_xxac.hex" –ex kill
 ```
 
 ## Debugging
