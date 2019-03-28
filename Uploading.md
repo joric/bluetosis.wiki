@@ -17,7 +17,7 @@ openocd -f interface/stlink-v2.cfg -f target/nrf51.cfg ^
 
 This is basically an [$1.80](https://www.aliexpress.com/item//32583160323.html) STM32 board (STM32F103C8T6)
 that you can use as an ST-Link V2 replacement.
-Use Demonstrator GUI from ST-LINK and UART adapter (A9-RX, A10-TX),
+Use [Demonstrator GUI](https://www.st.com/en/development-tools/flasher-stm32.html) from ST-LINK and UART adapter (A9-RX, A10-TX),
 to flash the programmer firmware (Blackmagic) first (select 128K device, offset 0x08002000, hit Flash).
 Then update USB drivers with zadig, hook up Mitosis board via SWD (A5 - SWCLK, B14 - SWDIO)
 and upload production firmware like this (considering COM5 is the first virtual port):
@@ -28,7 +28,6 @@ arm-none-eabi-gdb --quiet --batch -ex "target extended-remote \\.\COM5" ^
 ```
 ## Software
 
-* [Demonstrator GUI](https://www.st.com/en/development-tools/flasher-stm32.html) - standard flashing utility for STM32
 * [OpenOCD](http://www.freddiechopin.info/en/download/category/10-openocd-dev) - embedded debugger for Windows 10 ([openocd-0.10.0-dev-00247-g73b676c.7z](http://www.freddiechopin.info/en/download/category/10-openocd-dev?download=140%3Aopenocd-0.10.0-dev-00247-g73b676c))
 * [WinAVR](https://sourceforge.net/projects/winavr) - firmware tools for AVR MCU ([WinAVR-20100110-install.exe](https://sourceforge.net/projects/winavr/files/WinAVR/20100110/WinAVR-20100110-install.exe/download))
 * [Zadig](https://zadig.akeo.ie) - you will need to install libusb in order to run OpenOCD ([zadig-2.3.exe](https://zadig.akeo.ie/downloads/zadig-2.3.exe))
