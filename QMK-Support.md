@@ -1,4 +1,4 @@
-## This firmware does NOT use QMK
+Bluetosis firmware does NOT use QMK.
 
 QMK firwmare has massive incompatibility issues with ICCARM (IAR) that can't be fixed with preprocessor.
 So it's either a fully-GCC setup (armgcc and maybe uVision Keil) or patching QMK
