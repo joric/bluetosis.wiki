@@ -1,4 +1,4 @@
-#### QMK support is still in progress (firmware compiles fine without QMK)
+## This firmware does NOT use QMK
 
 QMK firwmare has massive incompatibility issues with ICCARM (IAR) that can't be fixed with preprocessor.
 So it's either a fully-GCC setup (armgcc and maybe uVision Keil) or patching QMK
