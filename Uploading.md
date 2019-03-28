@@ -17,8 +17,8 @@ openocd -f interface/stlink-v2.cfg -f target/nrf51.cfg ^
 
 This is basically an [$1.80](https://www.aliexpress.com/item//32583160323.html) STM32 board (STM32F103C8T6)
 that you can use as an ST-Link V2 replacement.
-Use [Demonstrator GUI](https://www.st.com/en/development-tools/flasher-stm32.html) from ST-LINK and UART adapter (A9-RX, A10-TX),
-to flash the programmer firmware ([Blackmagic](https://github.com/blacksphere/blackmagic)) first (select 128K device, offset 0x08002000, hit Flash).
+Use Demonstrator GUI from ST-LINK and UART adapter (A9-RX, A10-TX),
+to flash the programmer firmware (Blackmagic) first (select 128K device, offset 0x08002000, hit Flash).
 Then update USB drivers with [zadig](https://zadig.akeo.ie/), hook up Mitosis board via SWD (A5 - SWCLK, B14 - SWDIO)
 and upload production firmware like this (considering COM5 is the first virtual port):
 
