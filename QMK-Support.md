@@ -5,7 +5,13 @@ So it's either a fully-GCC setup (armgcc and maybe uVision Keil) or patching QMK
 (changes are small but I don't know if they ever get merged to the upstream).
 I've patched and compiled QMK for ICCARM but couldn't get correct keycodes so far.
 
-#### QMK incompatibility issues
+Fully-GCC setup is implementing here as a separate QMK Platform (still in progress):
+
+* https://github.com/joric/qmk_firmware/commits/nrf52
+
+As soon as it will be ready, Bluetosis is going to be deprecated.
+
+### IAR incompatibility issues
 
 * Excessive and unnecessary binary literals (e.g. `0b011` is C++14 only), should use hex or decimals
 * GCC-specific switch case ranges (`case A ... Z`, ), should use `if` and `else`
