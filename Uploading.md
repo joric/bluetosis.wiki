@@ -1,4 +1,4 @@
-You will need to consequently flash 2 files, softdevice and firmware (order does not matter).
+You will need to consequently flash 2 files, softdevice and firmware (order does not matter):
 
 * `s130_nrf51_2.0.1_softdevice.hex` from the [Nordic site](https://www.nordicsemi.com/search?query=s130) or from [nRF5x SDK 12.3.0](http://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v12.x.x/nRF5_SDK_12.3.0_d7731ad.zip)
 * `nrf51822_xxac.hex`, the latest .hex file from the [releases section](https://github.com/joric/bluetosis/releases)
