@@ -9,7 +9,7 @@ A separate QMK Platform for nRF5x (GCC-only) is here (still in progress):
 
 * https://github.com/joric/qmk_firmware/commits/nrf52
 
-As soon as it manages to run on 16K QFAA nRF51 modules, Bluetosis will be deprecated.
+As soon as it runs on 16K QFAA nRF51 modules, Bluetosis will be deprecated.
 
 ### IAR incompatibility issues
 
