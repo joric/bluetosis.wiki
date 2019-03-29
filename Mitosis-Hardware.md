@@ -3,6 +3,21 @@
 * Original Mitosis hardware and PCB repository: https://github.com/reversebias/mitosis-hardware
 * Mitosis hardware, KiCad version: https://github.com/joric/mitosis-hardware/tree/joric_kicad
 
+### Mitosis PCB
+
+Unused pins:
+
+* left pins: 11, 12, 20, 22, 25, LED pin 23
+* right pins: 11, 12, 16, 18, 20, LED pin 17
+
+Pins that may be used for side autodetection:
+
+* left-only pins: 16 (L_S16), 18 (L_S22)
+* right-only pins: 22 (R_S22), 25 (R_S16)
+
+![Mitosis-PCB](https://i.imgur.com/TDxuXfz.jpg)
+
+
 ## Bill of Materials
 
 * [ST-LINK/V2][stlink]: $2.54, had in stock (you can also use [$1.80](https://www.aliexpress.com/item//32583160323.html) STM32 board [instead](https://gojimmypi.blogspot.com/2017/07/BluePill-STM32F103-to-BlackMagic-Probe.html)).
@@ -22,20 +37,6 @@
 * Receiver: $7.84 ($3.50 + $1.80 + $2.54) firmware upgrade to ble and you wouldn't need it at all.
 
 So, about $20 for a single keyboard.
-
-### Mitosis PCB
-
-Unused pins:
-
-* left pins: 11, 12, 20, 22, 25, LED pin 23
-* right pins: 11, 12, 16, 18, 20, LED pin 17
-
-Pins that may be used for side autodetection:
-
-* left-only pins: 16 (L_S16), 18 (L_S22)
-* right-only pins: 22 (R_S22), 25 (R_S16)
-
-![Mitosis-PCB](https://i.imgur.com/TDxuXfz.jpg)
 
 [Blackmagic]: https://github.com/blacksphere/blackmagic
 [Bluepill]: https://www.aliexpress.com/item//32583160323.html
