@@ -10,7 +10,7 @@ and `NRF_LOG_USES_UART` in `sdk-config.h`. Note that built in debugging has its 
 
 ## GCC
 
-I use a small drop-in logger that initializes and runs local UART. It will redirect printf output to a given TX pin but you will be unable to see system messages.
+I use a small drop-in logger that initializes and runs local UART. It redirects printf output to a given TX pin but you will be unable to see system messages.
 
 There are no free broken out pins on the Mitosis so I've used pin 19 (bottom right key) as TX_PIN_NUMBER
 and it worked.
