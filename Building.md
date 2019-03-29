@@ -41,4 +41,4 @@ You can also merge Bluetooth softdevice with Bluetooth firmware using mergehex u
 mergehex.exe -m s130_nrf51_2.0.1_softdevice.hex nrf51822_xxac.hex -o out.hex
 ```
 
-But it's much faster and more convenient to flash softdevice just once and update firmware only.
+But it's much faster and more convenient to flash softdevice just once for quicker firmware updates.
