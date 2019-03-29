@@ -1,3 +1,9 @@
+## References
+
+* https://www.reddit.com/r/MechanicalKeyboards/comments/66588f/wireless_split_qmk_mitosis/
+* Original Mitosis hardware and PCB repository: https://github.com/reversebias/mitosis-hardware
+* Mitosis hardware, KiCad version: https://github.com/joric/mitosis-hardware
+
 ## Hardware
 
 * [ST-LINK/V2][stlink]: $2.54, had in stock (you can also use [$1.80](https://www.aliexpress.com/item//32583160323.html) STM32 board [instead](https://gojimmypi.blogspot.com/2017/07/BluePill-STM32F103-to-BlackMagic-Probe.html)).
@@ -64,6 +70,3 @@ Pins that may be used for side autodetection:
 [1206 4.7k]: https://www.aliexpress.com/item/-/32853745131.html
 [pinout-bmp]: https://i.imgur.com/KtkEpR9.jpg
 
-# References
-* Original Mitosis hardware and PCB repository: https://github.com/reversebias/mitosis-hardware
-* Mitosis hardware, KiCad version: https://github.com/joric/mitosis-hardware
