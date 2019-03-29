@@ -1,4 +1,4 @@
-## Firmware
+## Files
 
 You will need to consequently flash 2 files, softdevice and firmware (order does not matter).
 
