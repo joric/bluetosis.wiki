@@ -15,7 +15,7 @@ You will also need common GND and VCC to make it work. It doesn't really interfe
 
 ## Blackmagic
 
-It's recommended to use Bluepill board with Blackmagic firmware as a programmer and a debugger. It has a built in UART (pin A3) on the second virtual COM port so it uses less wires and doesn't need another USB. The best Windows serial monitor is probably Putty with enabled local echo (for keymap testing).
+It's pretty convenient to use Bluepill board with Blackmagic firmware as a programmer and a debugger. It has built in UART (pin A3) on the second virtual COM port and occupies only one physical USB. The best Windows serial monitor is probably Putty with enabled local echo (for keymap testing).
 
 Flashing Bluepill board | Uploading firmware | Debugging firmware
 -|-|-
