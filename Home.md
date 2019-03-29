@@ -1,4 +1,4 @@
-Welcome to the bluetosis wiki!
+Welcome to the Bluetosis wiki!
 
 People usually read [uploading](https://github.com/joric/bluetosis/wiki/Uploading) article first (there are also other articles in the sidebar).
 
