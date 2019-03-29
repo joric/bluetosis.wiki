@@ -18,8 +18,7 @@ You will also need common GND and VCC to make it work. It doesn't really interfe
 
 ## Blackmagic
 
-You can also use [Blackmagic] probe for debugging. It is actually the best because it has a built in UART ([pin A3][pinout-bmp]) on the second virtual COM port so you won't need another USB.
-I personally use [Bluepill] board with Blackmagic firmware as a programmer and a debugger and Putty with enabled local echo as a serial monitor.
+I personally use [Bluepill] board with Blackmagic firmware as a programmer and a debugger. It is actually the best because it has a built in UART ([pin A3][pinout-bmp]) on the second virtual COM port so you won't need another USB. I also use Putty with enabled local echo as a serial monitor.
 
 Flashing Bluepill board | Uploading firmware | Debugging firmware
 -|-|-
