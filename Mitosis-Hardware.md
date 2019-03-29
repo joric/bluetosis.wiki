@@ -35,6 +35,15 @@ Pins that may be used for side autodetection:
 
 So, about $20 for a single keyboard.
 
+## PCB Manufacturers
+
+* https://oshpark.com - 3 purple receiver PCBs, $5.40, untracked, 21 days
+* http://easyeda.com - 10 green PCBs for $2 + $11.32 shipping = $13.32, trackable, 10 days
+* https://www.elecrow.com - 6 black PCBs for $4.90 + $6.42 shipping = $11.32, trackable, 36 days
+* http://dirtypcbs.com - 10 black for $16.95 + $9.00 shipping = $25.95, untrackable, lost/refunded
+* https://www.seeedstudio.com - 10 black PCBs for $4.90 + $16.50 shipping = $21.40 - untested
+* https://jlcpcb.com - 10 black PCBs for $2 + $10.98 shipping = $12.98 - untested
+
 [Blackmagic]: https://github.com/blacksphere/blackmagic
 [Bluepill]: https://www.aliexpress.com/item//32583160323.html
 [mitosis-bt.hex]: https://raw.githubusercontent.com/joric/mitosis/devel/precompiled/mitosis-bt.hex
