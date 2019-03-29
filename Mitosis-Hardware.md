@@ -1,7 +1,7 @@
-## Mitosis PCB
-
 * Original Mitosis hardware and PCB repository: https://github.com/reversebias/mitosis-hardware
 * Mitosis hardware, KiCad version: https://github.com/joric/mitosis-hardware/tree/joric_kicad
+
+## Mitosis PCB
 
 ![Mitosis-PCB](https://i.imgur.com/TDxuXfz.jpg)
 
