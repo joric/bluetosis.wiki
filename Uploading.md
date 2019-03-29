@@ -38,7 +38,7 @@ You will need the following software:
 * [Blackmagic](https://github.com/blacksphere/blackmagic) firmware (`blackmagic.bin`, built with `make clean && make PROBE_HOST=stlink`)
 * [arm-none-eabi-gdb](https://developer.arm.com/tools-and-software/open-source-software/gnu-toolchain/gnu-rm/downloads) (I use one from the gnu-rm toolchain)
 
-Set jumpers to 0-1/0-0, hook up UART adapter (A9 - RX, A10 - TX), open .bin, select 128K device, offset 0x08002000, hit Flash. Set jumpers to 0-0/0-0, update USB drivers with Zadig and hook up production board via SWD (A5 - SWCLK, B14 - SWDIO). Now you can upload production firmware as follows (considering COM5 is the first virtual port):
+Set jumpers to 0-1/0-0, hook up UART adapter (A9 - RX, A10 - TX), open .bin, select 128K device, offset 0x08002000, hit Flash. Set jumpers to 0-0/0-0, update USB drivers with Zadig, hook up Mitosis via SWD (A5 - SWCLK, B14 - SWDIO). Now you can upload production firmware as follows (considering COM5 is the first virtual port):
 
 ```
 arm-none-eabi-gdb --quiet --batch -ex "target extended-remote \\.\COM5" ^
