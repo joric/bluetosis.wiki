@@ -1,4 +1,4 @@
-## Sources
+## Repositories
 
 * Original Mitosis hardware and PCB repository: https://github.com/reversebias/mitosis-hardware
 * Mitosis hardware, KiCad version: https://github.com/joric/mitosis-hardware
