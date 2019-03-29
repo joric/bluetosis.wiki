@@ -4,7 +4,7 @@
 * Original Mitosis hardware and PCB repository: https://github.com/reversebias/mitosis-hardware
 * Mitosis hardware, KiCad version: https://github.com/joric/mitosis-hardware
 
-## Hardware
+## Bill of Materials
 
 * [ST-LINK/V2][stlink]: $2.54, had in stock (you can also use [$1.80](https://www.aliexpress.com/item//32583160323.html) STM32 board [instead](https://gojimmypi.blogspot.com/2017/07/BluePill-STM32F103-to-BlackMagic-Probe.html)).
 * [YJ-14015][yj-ali]: nrf51822 modules, 3 pcs: $10.5 ($3.50 * 3), free shipping, need 2/3, so $7.
