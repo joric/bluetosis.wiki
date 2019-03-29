@@ -1,6 +1,6 @@
 Neither nRF51822 nor ST-Link V2 have SWO pin for printf
 ([there is no tracing hardware in the nRF51 series](https://devzone.nordicsemi.com/f/nordic-q-a/1875/nrf51822---debug-output-via-j-link-swo)),
-so you have to use UART. You only need ONE pin to print messages via UART (e.g. using Arduino IDE Serial Monitor).
+so you have to use UART. You only need ONE pin to print and read debug messages using UART (e.g. with Arduino IDE Serial Monitor).
 
 ## IAR
 
@@ -8,12 +8,9 @@ In IAR you can try using `NRF_LOG_ENABLED` and `NRF_LOG_USES_UART` in `sdk-confi
 
 ## GCC
 
-I use a small drop-in logger that initializes and runs local UART. It redirects printf output to a given TX pin but you will be unable to see system messages.
+I use a small drop-in logger implementation that initializes and runs local UART. It redirects printf output to a given TX pin. It's pretty convenient and doesn't need much space but you will be unable to see system messages.
 
-There are no free broken out pins on Mitosis so I've used pin 19 (bottom right key) as TX_PIN_NUMBER
-and it worked.
-
-Hook up a single UART RX pin at 115200 baud ([currently pin 21, key S15 or S23](https://i.imgur.com/apx8W8W.png)).
+There are no free broken out pins on Mitosis so you can just use pin 19 (bottom right key) as TX_PIN_NUMBER. Hook up a single UART RX pin at 115200 baud ([currently pin 21, key S15 or S23](https://i.imgur.com/apx8W8W.png)).
 You will also need common GND and VCC to make it work. It doesn't really interfere much with the keyboard matrix so you can use any pin you want, just don't use the same pin for TX and RX to avoid feedback.
 
 ## Blackmagic
