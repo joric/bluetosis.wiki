@@ -7,7 +7,7 @@
 
 * [Mitosis-BT layout in KLE](http://www.keyboard-layout-editor.com/#/gists/3f5dd1c848bb9a7a723161ad5e0c8e39)
 
-The keymap file:
+Keymap file:
 ```
 enum mitosis_layers
 {
