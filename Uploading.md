@@ -29,14 +29,16 @@ openocd -f interface/stlink-v2.cfg -f target/nrf51.cfg ^
 
 ### BluePill
 
-If you want to cut expenses and get an advanced programmer with two serial ports you may consider BluePill. This is basically an [$1.80](https://www.aliexpress.com/item//32583160323.html) STM32 board (STM32F103C8T6)
-that you can use as an ST-Link V2 replacement.
+Use it if you want to cut expenses and get an advanced programmer. This is basically an [$1.80](https://www.aliexpress.com/item//32583160323.html) STM32 board (STM32F103C8T6)
+that you can use as an ST-Link V2 replacement. It creates two virtual ports (GDB and UART for debugging) no OpenOCD needed.
 
-Use [Demonstrator GUI](https://www.st.com/en/development-tools/flasher-stm32.html)
-from ST-LINK and UART adapter (A9 - RX, A10 - TX),
-to flash the programmer firmware (Blackmagic) first (select 128K device, offset 0x08002000, hit Flash).
-Then update USB drivers with zadig, hook up Mitosis board via SWD (A5 - SWCLK, B14 - SWDIO)
-and upload production firmware like this (considering COM5 is the first virtual port):
+You will need the following software:
+
+* [STM32 Flash loader demonstrator](https://www.st.com/en/development-tools/flasher-stm32.html) (stock STM-32 firmware flasher)
+* [Blackmagic](https://github.com/blacksphere/blackmagic) firmware (`blackmagic.bin`, built with `make clean && make PROBE_HOST=stlink`)
+* [arm-none-eabi-gdb](https://developer.arm.com/tools-and-software/open-source-software/gnu-toolchain/gnu-rm/downloads) (I use one from the gnu-rm toolchain)
+
+Set jumpers to 0-1/0-0, hook up UART adapter (A9 - RX, A10 - TX), open .bin, select 128K device, offset 0x08002000, hit Flash. Set jumpers to 0-0/0-0, update USB drivers with Zadig and hook up production board via SWD (A5 - SWCLK, B14 - SWDIO). Now you can upload production firmware as follows (considering COM5 is the first virtual port):
 
 ```
 arm-none-eabi-gdb --quiet --batch -ex "target extended-remote \\.\COM5" ^
