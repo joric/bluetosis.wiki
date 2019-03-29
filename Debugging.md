@@ -6,11 +6,11 @@ so you have to use UART. You only need ONE pin to print messages via UART (e.g. 
 
 There is a built in `NRF_LOG` in Nordic SDK. In IAR you can try using `NRF_LOG_ENABLED`
 and `NRF_LOG_USES_UART` in `sdk-config.h`. Note that built in debugging has its own pin settings in `sdk-config.h`
-(not the ones that are in the `custom_board.h`).
+(not the ones that are in the `custom_board.h`). Note that built in `NRF_LOG` does not work with GCC (probably no memory on nRF51).
 
 ## GCC
 
-Note that built in `NRF_LOG` does not work with GCC (probably no memory on nRF51). I had to write a small drop-in replacement that initializes and runs local UART. It will redirect printf output to a given TX pin but you will be unable to see system messages.
+I wrote a small drop-in replacement that initializes and runs local UART. It will redirect printf output to a given TX pin but you will be unable to see system messages.
 
 There are no free broken out pins on the Mitosis so I've used pin 19 (bottom right key) as TX_PIN_NUMBER
 and it worked.
