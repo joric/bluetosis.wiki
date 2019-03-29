@@ -5,11 +5,11 @@ So it's either a fully-GCC setup (armgcc and maybe uVision Keil) or patching QMK
 (changes are small but I don't know if they ever get merged to the upstream).
 I've patched and compiled QMK for ICCARM but couldn't get correct keycodes so far.
 
-Fully-GCC setup as a separate QMK Platform is here (still in progress):
+Fully-GCC setup (as a separate QMK Platform) is here (it's very experimental):
 
 * https://github.com/joric/qmk_firmware/commits/nrf52
 
-As soon as it will be ready, Bluetosis is going to be deprecated.
+As soon as it manages to run on 16K QFAA nRF51 modules, Bluetosis will be deprecated.
 
 ### IAR incompatibility issues
 
