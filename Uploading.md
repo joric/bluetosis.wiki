@@ -27,7 +27,7 @@ openocd -f interface/stlink-v2.cfg -f target/nrf51.cfg -c init ^
 
 ```
 
-### BluePill
+### BluePill (Preferred)
 
 Use it if you want to cut expenses and get an advanced programmer. This is basically an [$1.80](https://www.aliexpress.com/item//32583160323.html) STM32 board (STM32F103C8T6)
 that you can use as an ST-Link V2 replacement. It conveniently creates two virtual ports via USB (GDB and UART for debugging) no OpenOCD needed.
