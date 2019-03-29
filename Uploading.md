@@ -30,7 +30,7 @@ openocd -f interface/stlink-v2.cfg -f target/nrf51.cfg -c init ^
 ### BluePill
 
 Use it if you want to cut expenses and get an advanced programmer. This is basically an [$1.80](https://www.aliexpress.com/item//32583160323.html) STM32 board (STM32F103C8T6)
-that you can use as an ST-Link V2 replacement. It conveniently creates two virtual ports (GDB and UART for debugging) no OpenOCD needed.
+that you can use as an ST-Link V2 replacement. It conveniently creates two virtual ports via USB (GDB and UART for debugging) no OpenOCD needed.
 
 You will need the following software:
 
@@ -38,7 +38,7 @@ You will need the following software:
 * [Blackmagic](https://github.com/blacksphere/blackmagic) firmware (namely `blackmagic.bin`, built with `make PROBE_HOST=stlink`)
 * [arm-none-eabi-gdb](https://developer.arm.com/tools-and-software/open-source-software/gnu-toolchain/gnu-rm/downloads) (I use one from the gnu-rm toolchain)
 
-You have to flash the STM32 board first. Set jumpers to bootloader mode (0-1/0-0), hook up UART adapter (A9 - RX, A10 - TX), open `blackmagic.bin` in Demonstrator GUI, select 128K device, offset 0x08002000, hit Flash, unplug UART adapter, set jumpers back, plug in USB and update USB drivers with libusb from Zadig.
+You have to flash the STM32 board first. Set jumpers to bootloader mode (0-1/0-0), hook up UART adapter (A9 - RX, A10 - TX), open `blackmagic.bin` in Demonstrator GUI, force select 128K device, offset 0x08002000, hit Flash, unplug UART adapter, set jumpers back, plug in USB and update USB drivers with libusb from Zadig.
 
 To flash nRF module, hook it up to the STM32 board (A5 - SWCLK, B14 - SWDIO, GND - GND, 3.3V - VCC) and run this batch (considering COM5 is the first virtual port):
 
