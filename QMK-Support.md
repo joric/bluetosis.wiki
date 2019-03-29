@@ -5,7 +5,7 @@ So it's either a fully-GCC setup (armgcc and maybe uVision Keil) or patching QMK
 (changes are small but I don't know if they ever get merged to the upstream).
 I've patched and compiled QMK for ICCARM but couldn't get correct keycodes so far.
 
-A separate QMK Platform for nRF5x (GCC-only) is here (still in progress):
+A separate QMK fork implementing nRF5x platform (GCC-only) is here (still in progress):
 
 * https://github.com/joric/qmk_firmware/commits/nrf52
 
