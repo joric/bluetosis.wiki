@@ -64,8 +64,7 @@ Pins that may be used for side autodetection:
 [1206 4.7k]: https://www.aliexpress.com/item/-/32853745131.html
 [pinout-bmp]: https://i.imgur.com/KtkEpR9.jpg
 
-## References
+## Links
 
-* https://www.reddit.com/r/MechanicalKeyboards/comments/66588f/wireless_split_qmk_mitosis/
 * Original Mitosis hardware and PCB repository: https://github.com/reversebias/mitosis-hardware
 * Mitosis hardware, KiCad version: https://github.com/joric/mitosis-hardware
