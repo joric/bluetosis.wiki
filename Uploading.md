@@ -1,7 +1,7 @@
-You will need to flash 2 files (order does not matter, and you need to flash softdevice just once):
+You will need to flash two files (flash softdevice just once, order does not matter as they use different addresses):
 
-* s130_nrf51_2.0.1_softdevice.hex - from the [Nordic site](https://www.nordicsemi.com/search?query=s130) or from [nRF5x SDK 12.3.0](http://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v12.x.x/nRF5_SDK_12.3.0_d7731ad.zip)
-* nrf51822_xxac.hex - from the [download section](https://github.com/joric/bluetosis/releases)
+* `s130_nrf51_2.0.1_softdevice.hex` from the [Nordic site](https://www.nordicsemi.com/search?query=s130) or from [nRF5x SDK 12.3.0](http://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v12.x.x/nRF5_SDK_12.3.0_d7731ad.zip)
+* `nrf51822_xxac.hex` or simply the latest .hex file from the [download section](https://github.com/joric/bluetosis/releases)
 
 You may use either ST-Link V2 or BluePill-based DIY programmer (the latter is cheaper and more convenient)
 
