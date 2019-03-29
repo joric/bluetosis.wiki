@@ -29,7 +29,7 @@ openocd -f interface/stlink-v2.cfg -f target/nrf51.cfg ^
 
 ### BluePill
 
-This is basically an [$1.80](https://www.aliexpress.com/item//32583160323.html) STM32 board (STM32F103C8T6)
+If you're advanced user you may consider BluePill. This is basically an [$1.80](https://www.aliexpress.com/item//32583160323.html) STM32 board (STM32F103C8T6)
 that you can use as an ST-Link V2 replacement.
 Use [Demonstrator GUI](https://www.st.com/en/development-tools/flasher-stm32.html)
 from ST-LINK and UART adapter (A9 - RX, A10 - TX),
