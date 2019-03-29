@@ -1,6 +1,6 @@
 Welcome to the bluetosis wiki!
 
-People usually read uploading instructions first (you can also read articles from the sidebar):
+People usually read uploading instructions first (there are also articles in the sidebar):
 
 * [Uploading](https://github.com/joric/bluetosis/wiki/Uploading)
 
