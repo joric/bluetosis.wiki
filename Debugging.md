@@ -4,7 +4,7 @@ so you have to use UART. You only need ONE pin to print and read debug messages 
 
 ## IAR
 
-In IAR you can try using `NRF_LOG_ENABLED` and `NRF_LOG_USES_UART` in `sdk-config.h`. Note that built in debugging has its own pin settings in `sdk-config.h` (not the ones that are in the `custom_board.h`). Sadly it does not work with GCC (probably not enough RAM on 16K QFAA nRF51 modules).
+In IAR you can try using `NRF_LOG_ENABLED` and `NRF_LOG_USES_UART` in `sdk-config.h`. Note that built in debugging has its own pin settings in `sdk-config.h` (not `custom_board.h`). Sadly it does not work with GCC (probably not enough RAM on 16K QFAA nRF51 modules).
 
 ## GCC
 
