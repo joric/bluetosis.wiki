@@ -5,13 +5,6 @@ You will need to flash two files (order does not matter and you may flash softde
 * `s130_nrf51_2.0.1_softdevice.hex` from the [Nordic site](https://www.nordicsemi.com/search?query=s130) or from [nRF5x SDK 12.3.0](http://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v12.x.x/nRF5_SDK_12.3.0_d7731ad.zip)
 * `nrf51822_xxac.hex` or simply the latest .hex file from the [download section](https://github.com/joric/bluetosis/releases)
 
-## Software
-
-### Windows
-* [OpenOCD](http://www.freddiechopin.info/en/download/category/10-openocd-dev) - embedded debugger for Windows 10 ([openocd-0.10.0-dev-00247-g73b676c.7z](http://www.freddiechopin.info/en/download/category/10-openocd-dev?download=140%3Aopenocd-0.10.0-dev-00247-g73b676c))
-* [WinAVR](https://sourceforge.net/projects/winavr) - firmware tools for AVR MCU ([WinAVR-20100110-install.exe](https://sourceforge.net/projects/winavr/files/WinAVR/20100110/WinAVR-20100110-install.exe/download))
-* [Zadig](https://zadig.akeo.ie) - you will need to install libusb in order to run OpenOCD ([zadig-2.3.exe](https://zadig.akeo.ie/downloads/zadig-2.3.exe))
-
 ## Hardware
 
 You may use either ST-Link V2 or BluePill-based DIY programmer (the latter is cheaper and more convenient)
@@ -44,4 +37,9 @@ arm-none-eabi-gdb --quiet --batch -ex "target extended-remote \\.\COM5" ^
 -ex "mon swdp_scan" -ex "att 1" –ex "load nrf51822_xxac.hex" –ex kill
 ```
 
+## Software
 
+### Windows
+* [OpenOCD](http://www.freddiechopin.info/en/download/category/10-openocd-dev) - embedded debugger for Windows 10 ([openocd-0.10.0-dev-00247-g73b676c.7z](http://www.freddiechopin.info/en/download/category/10-openocd-dev?download=140%3Aopenocd-0.10.0-dev-00247-g73b676c))
+* [WinAVR](https://sourceforge.net/projects/winavr) - firmware tools for AVR MCU ([WinAVR-20100110-install.exe](https://sourceforge.net/projects/winavr/files/WinAVR/20100110/WinAVR-20100110-install.exe/download))
+* [Zadig](https://zadig.akeo.ie) - you will need to install libusb in order to run OpenOCD ([zadig-2.3.exe](https://zadig.akeo.ie/downloads/zadig-2.3.exe))
