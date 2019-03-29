@@ -34,7 +34,7 @@ that you can use as an ST-Link V2 replacement. It creates two virtual ports (GDB
 
 You will need the following software:
 
-* [STM32 Flash loader demonstrator](https://www.st.com/en/development-tools/flasher-stm32.html) (stock STM-32 firmware flasher)
+* [STM32 Flash loader demonstrator](https://www.st.com/en/development-tools/flasher-stm32.html) (stock STM32 firmware flasher)
 * [Blackmagic](https://github.com/blacksphere/blackmagic) firmware (`blackmagic.bin`, built with `make clean && make PROBE_HOST=stlink`)
 * [arm-none-eabi-gdb](https://developer.arm.com/tools-and-software/open-source-software/gnu-toolchain/gnu-rm/downloads) (I use one from the gnu-rm toolchain)
 
