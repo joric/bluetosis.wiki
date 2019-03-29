@@ -35,10 +35,12 @@ that you can use as an ST-Link V2 replacement. It creates two virtual ports (GDB
 You will need the following software:
 
 * [STM32 Flash loader demonstrator](https://www.st.com/en/development-tools/flasher-stm32.html) (stock STM32 firmware flasher)
-* [Blackmagic](https://github.com/blacksphere/blackmagic) firmware (`blackmagic.bin`, built with `make clean && make PROBE_HOST=stlink`)
+* [Blackmagic](https://github.com/blacksphere/blackmagic) firmware (namely `blackmagic.bin`, built with `make PROBE_HOST=stlink`)
 * [arm-none-eabi-gdb](https://developer.arm.com/tools-and-software/open-source-software/gnu-toolchain/gnu-rm/downloads) (I use one from the gnu-rm toolchain)
 
-Set jumpers to 0-1/0-0, hook up UART adapter (A9 - RX, A10 - TX), open blackmagic.bin in Demonstrator GUI, select 128K device, offset 0x08002000, hit Flash. Set jumpers to 0-0/0-0, plug in USB, update USB drivers with Zadig, hook up Mitosis via SWD (A5 - SWCLK, B14 - SWDIO). Now you can upload production firmware as follows (considering COM5 is the first virtual port):
+You have to flash the STM32 board first. Set jumpers to bootloader mode (0-1/0-0), hook up UART adapter (A9 - RX, A10 - TX), open `blackmagic.bin` in Demonstrator GUI, select 128K device, offset 0x08002000, hit Flash, unplug UART adapter, set jumpers back, plug in USB and update USB drivers with libusb from Zadig.
+
+To flash nRF module, hook it up to the STM32 board (A5 - SWCLK, B14 - SWDIO, GND - GND, 3.3V - VCC) and run this batch (considering COM5 is the first virtual port):
 
 ```
 arm-none-eabi-gdb --quiet --batch -ex "target extended-remote \\.\COM5" ^
