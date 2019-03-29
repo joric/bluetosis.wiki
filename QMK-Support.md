@@ -24,7 +24,7 @@ As soon as it will be ready, Bluetosis is going to be deprecated.
 * add `__attribute__(x)=`  to the preprocessor directives, use `__weak` or whatever instead
 * add dummy Atmel-specific variables and functions `PORTF`, `PORTD`, etc.
 
-#### QMK embedding guide
+### QMK embedding guide
 
 * add `QMK_KEYBOARD_H="your_hardware_name.h"` to the preprocessor directives
 * add `#include "keyboard.h"`, add QMK paths (quantum/, tmk_core/common/, etc.)
