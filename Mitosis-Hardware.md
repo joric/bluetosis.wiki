@@ -43,6 +43,7 @@ So, about $20 for a single keyboard.
 * http://dirtypcbs.com - 10 black for $16.95 + $9.00 shipping = $25.95, untrackable, lost/refunded
 * https://www.seeedstudio.com - 10 black PCBs for $4.90 + $16.50 shipping = $21.40 - untested
 * https://jlcpcb.com - 10 black PCBs for $2 + $10.98 shipping = $12.98 - untested
+* https://pcbs.io - $3.77 + free trackable shippling for 4 Pro Micro-sized PCBs - untested
 
 [Blackmagic]: https://github.com/blacksphere/blackmagic
 [Bluepill]: https://www.aliexpress.com/item//32583160323.html
