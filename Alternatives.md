@@ -1,4 +1,4 @@
-Bluetosis uses proprietary Gazell protocol as a second wireless channel (for backward compatiblity). There are a few split keyboards that successfully run Bluetooth HID and Bluetooth UART service concurrently. Most of them use Adafruit nRF52 library and simple sketches written and compiled in Arduino IDE.
+Bluetosis uses proprietary Gazell protocol for backward compatiblity. There are a few split keyboards that successfully run Bluetooth HID and Bluetooth UART service concurrently. Most of them use Adafruit nRF52 library and simple sketches written and compiled in Arduino IDE.
 
 #### Arduino nRF5
 
