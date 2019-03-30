@@ -60,36 +60,3 @@ There are numerous Mitosis clones. Some of them use diode matrix, unsupported by
 * [Redox Wireless](https://github.com/mattdibi/redox-keyboard/tree/master/redox-w) (Redox Wireless a.k.a. codename Ultron) ([Reddit](https://www.reddit.com/r/MechanicalKeyboards/comments/9jwg0u/redox_codename_ultron/))
 * [Apoptosis](https://github.com/pseudoku/Apoptosis) (44-keys Mitosis clone with staggering stagger) ([Reddit](https://www.reddit.com/r/MechanicalKeyboards/comments/9y0xyo/a_small_oddball_family/)) ([Image](https://i.redd.it/uok64wt73zy11.jpg))
 * [Jorian](https://github.com/joric/jorian) (44-key 16-column wireless split keyboard in a 100x100 mm PCB) ([Pictures](https://imgur.com/a/ox6qtGx))
-
-
-[Blackmagic]: https://github.com/blacksphere/blackmagic
-[Bluepill]: https://www.aliexpress.com/item//32583160323.html
-[mitosis-bt.hex]: https://raw.githubusercontent.com/joric/mitosis/devel/precompiled/mitosis-bt.hex
-[ST-LINK/V2]: http://www.ebay.com/itm/331803020521
-[OpenOCD]: http://www.freddiechopin.info/en/download/category/10-openocd-dev
-[YJ-14015]: https://www.ebay.com/itm/282575577879
-[Blackmagic]: https://gojimmypi.blogspot.com/2017/07/BluePill-STM32F103-to-BlackMagic-Probe.html
-[nRF5 SDK 11]: https://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v11.x.x/nRF5_SDK_11.0.0_89a8197.zip
-[pinout]: https://i.imgur.com/apx8W8W.png
-[RAM]: https://devzone.nordicsemi.com/b/blog/posts/rom-and-ram-management
-[EasyEDA]: https://easyeda.com
-[OshPark]: https://oshpark.com
-[ASMB-MTB1-0A3A2]: https://www.aliexpress.com/item/-/32809898075.html
-[Si2302]: https://www.aliexpress.com/item/-/32883659198.html
-[mitosis.zip]: https://github.com/reversebias/mitosis-hardware/blob/master/gerbers/mitosis.zip
-[receiver.zip]: https://github.com/reversebias/mitosis-hardware/blob/master/gerbers/receiver.zip
-[stlink]: http://www.ebay.com/itm/331803020521
-[yj-ali]: https://www.aliexpress.com/item/-/32832872640.html
-[yj-ebay]: https://www.ebay.com/itm/282575577879
-[IAR]: https://www.iar.com
-[NRF5 SDK]: https://developer.nordicsemi.com/nRF5_SDK
-[OpenOCD]: http://www.freddiechopin.info/en/download/category/10-openocd-dev
-[WinAVR]: https://sourceforge.net/projects/winavr
-[Zadig]: https://zadig.akeo.ie
-[nRF5_SDK_11.0.0_89a8197.zip]: https://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v11.x.x/nRF5_SDK_11.0.0_89a8197.zip
-[openocd-0.10.0-dev-00247-g73b676c.7z]: http://www.freddiechopin.info/en/download/category/10-openocd-dev?download=140%3Aopenocd-0.10.0-dev-00247-g73b676c
-[WinAVR-20100110-install.exe]: https://sourceforge.net/projects/winavr/files/WinAVR/20100110/WinAVR-20100110-install.exe/download
-[zadig-2.3.exe]: https://zadig.akeo.ie/downloads/zadig-2.3.exe
-[AMS1117]: https://www.aliexpress.com/item/-/32826077143.html
-[1206 4.7k]: https://www.aliexpress.com/item/-/32853745131.html
-[pinout-bmp]: https://i.imgur.com/KtkEpR9.jpg
