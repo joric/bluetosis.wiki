@@ -17,15 +17,15 @@ Pins that may be used for side autodetection:
 
 ## Bill of Materials
 
-* [ST-LINK/V2][stlink]: $2.54, had in stock (you can also use [$1.80](https://www.aliexpress.com/item//32583160323.html) STM32 board [instead](https://gojimmypi.blogspot.com/2017/07/BluePill-STM32F103-to-BlackMagic-Probe.html)).
-* [YJ-14015][yj-ali]: nrf51822 modules, 3 pcs: $10.5 ($3.50 * 3), free shipping, need 2/3, so $7.
-* [10 main PCB's][mitosis.zip] from [EasyEDA], $13.32 ($2 + $11.32 for trackable shipping), used 4/10, so $5.32.
-* [3 receiver PCB's][receiver.zip] from [OshPark], $5.40, free shipping, used only 1/3, so $1.80.
+* [ST-LINK/V2](http://www.ebay.com/itm/331803020521): $2.54, had in stock (you can also use [$1.80](https://www.aliexpress.com/item//32583160323.html) STM32 board [instead](https://gojimmypi.blogspot.com/2017/07/BluePill-STM32F103-to-BlackMagic-Probe.html)).
+* [YJ-14015](https://www.aliexpress.com/item/-/32832872640.html): nrf51822 modules, 3 pcs: $10.5 ($3.50 * 3), free shipping, need 2/3, so $7.
+* [10 main PCB's](https://github.com/reversebias/mitosis-hardware/blob/master/gerbers/mitosis.zip) from [EasyEDA](https://easyeda.com), $13.32 ($2 + $11.32 for trackable shipping), used 4/10, so $5.32.
+* [3 receiver PCB's](https://github.com/reversebias/mitosis-hardware/blob/master/gerbers/receiver.zip) from [OshPark](https://oshpark.com), $5.40, free shipping, used only 1/3, so $1.80.
 * [Arduino Pro Micro](https://www.aliexpress.com/item/-/32648920631.html) from Aliexpress (price varies from $2.54 to $4), had in stock.
-* [Si2302] mosfets: board survives reverse polarity for a while, you may just [short the pads](https://i.imgur.com/h1Mx8Yw.jpg).
-* [ASMB-MTB1-0A3A2] from Aliexpress (or Cree CLVBA-FKA, or 3 single LEDs, very optional)
-* [AMS1117]: 5v to 3v regulator, had in stock. You probably can use diodes for 2v drop.
-* [1206 4.7k] resistor arrays, 2 pcs: had in stock (taken from an old motherboard).
+* [Si2302](https://www.aliexpress.com/item/-/32883659198.html) mosfets: board survives reverse polarity for a while, you may just [short the pads](https://i.imgur.com/h1Mx8Yw.jpg).
+* [ASMB-MTB1-0A3A2](https://www.aliexpress.com/item/-/32809898075.html) from Aliexpress (or Cree CLVBA-FKA, or 3 single LEDs, very optional)
+* [AMS1117](https://www.aliexpress.com/item/-/32826077143.html): 5v to 3v regulator, had in stock. You probably can use diodes for 2v drop.
+* [1206 4.7k](https://www.aliexpress.com/item/-/32853745131.html) resistor arrays, 2 pcs: had in stock (taken from an old motherboard).
 * Switches and caps: most of you have more than you can handle.
 
 ### Total
@@ -34,16 +34,6 @@ Pins that may be used for side autodetection:
 * Receiver: $7.84 ($3.50 + $1.80 + $2.54) firmware upgrade to ble and you wouldn't need it at all.
 
 So, about $20 for a single keyboard.
-
-## PCB Manufacturers
-
-* https://oshpark.com - 3 purple receiver PCBs, $5.40, untracked, 21 days
-* http://easyeda.com - 10 green PCBs for $2 + $11.32 shipping = $13.32, trackable, 10 days
-* https://www.elecrow.com - 6 black PCBs for $4.90 + $6.42 shipping = $11.32, trackable, 36 days
-* http://dirtypcbs.com - 10 black for $16.95 + $9.00 shipping = $25.95, untrackable, lost/refunded
-* https://www.seeedstudio.com - 10 black PCBs for $4.90 + $16.50 shipping = $21.40 - untested
-* https://jlcpcb.com - 10 black PCBs for $2 + $10.98 shipping = $12.98 - untested
-* https://pcbs.io - $3.77 + free trackable shippling for 4 Pro Micro-sized PCBs - untested
 
 ## Mitosis clones
 
@@ -60,3 +50,13 @@ There are numerous Mitosis clones. Some of them use diode matrix, unsupported by
 * [Redox Wireless](https://github.com/mattdibi/redox-keyboard/tree/master/redox-w) (Redox Wireless a.k.a. codename Ultron) ([Reddit](https://www.reddit.com/r/MechanicalKeyboards/comments/9jwg0u/redox_codename_ultron/))
 * [Apoptosis](https://github.com/pseudoku/Apoptosis) (44-keys Mitosis clone with staggering stagger) ([Reddit](https://www.reddit.com/r/MechanicalKeyboards/comments/9y0xyo/a_small_oddball_family/)) ([Image](https://i.redd.it/uok64wt73zy11.jpg))
 * [Jorian](https://github.com/joric/jorian) (44-key 16-column wireless split keyboard in a 100x100 mm PCB) ([Pictures](https://imgur.com/a/ox6qtGx))
+
+## PCB Manufacturers
+
+* https://oshpark.com - 3 purple receiver PCBs, $5.40, untracked, 21 days
+* http://easyeda.com - 10 green PCBs for $2 + $11.32 shipping = $13.32, trackable, 10 days
+* https://www.elecrow.com - 6 black PCBs for $4.90 + $6.42 shipping = $11.32, trackable, 36 days
+* http://dirtypcbs.com - 10 black for $16.95 + $9.00 shipping = $25.95, untrackable, lost/refunded
+* https://www.seeedstudio.com - 10 black PCBs for $4.90 + $16.50 shipping = $21.40 - untested
+* https://jlcpcb.com - 10 black PCBs for $2 + $10.98 shipping = $12.98 - untested
+* https://pcbs.io - $3.77 + free trackable shippling for 4 Pro Micro-sized PCBs - untested
