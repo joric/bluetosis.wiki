@@ -1,5 +1,3 @@
-## Mitosis clones
-
 There are numerous Mitosis clones. Some of them use diode matrix, unsupported by this software.
 
 * [Interphase](https://github.com/Durburz/interphase) (66 keys, diode matrix, voltage regulator, AAA battery) ([Reddit](https://redd.it/7ggeww))
