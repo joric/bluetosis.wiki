@@ -45,6 +45,8 @@ So, about $20 for a single keyboard.
 * https://jlcpcb.com - 10 black PCBs for $2 + $10.98 shipping = $12.98 - untested
 * https://pcbs.io - $3.77 + free trackable shippling for 4 Pro Micro-sized PCBs - untested
 
+## Mitosis clones
+
 There are numerous Mitosis clones. Some of them use diode matrix, unsupported by this software.
 
 * [Interphase](https://github.com/Durburz/interphase) (66 keys, diode matrix, voltage regulator, AAA battery) ([Reddit](https://redd.it/7ggeww))
