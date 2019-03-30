@@ -1,3 +1,5 @@
+Bluetosis uses proprietary Gazell protocol for backward compatibility. There are alternatives.
+
 ### Bluetooth UART service
 
 There are a few split keyboards that successfully run Bluetooth HID and Bluetooth UART service concurrently.
