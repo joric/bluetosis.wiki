@@ -1,6 +1,6 @@
 Bluetosis uses proprietary Gazell protocol as a second channel, for backward compatiblity. There are a few split keyboards that successfully run Bluetooth HID and Bluetooth UART service concurrently. Most of them use Adafruit nRF52 library and simple sketches written and compiled in Arduino IDE.
 
-#### Arduino nRF5
+## Arduino nRF5
 
 There is [Arduino-nRF5 by Sandeep Mistry] that supports nRF51.
 You could use [arduino-BLEPeripheral] library for sketches.
@@ -10,7 +10,7 @@ Sadly this library has [multiple issues](https://github.com/sandeepmistry/arduin
 [Arduino-nRF5 by Sandeep Mistry]: https://github.com/sandeepmistry/arduino-nRF5
 [arduino-BLEPeripheral]: https://github.com/sandeepmistry/arduino-BLEPeripheral
 
-#### Arduino nRF52
+## Arduino nRF52
 
 Note that Arduino nRF52 builds (usually based on [Bluefruit nRF52](https://www.adafruit.com/product/3406) boards)
 are NOT compatible with the Mitosis keyboard (softdevice s132 and all the software is nRF52-only, Mitosis is nRF51-based).
@@ -18,7 +18,7 @@ are NOT compatible with the Mitosis keyboard (softdevice s132 and all the softwa
 * [Curves - my bluetooth split](https://redd.it/86asf6) by [/u/JKPro777](http://reddit.com/u/JKPro777)
 * [Split Bluetooth Keyboard](https://redd.it/7fdrdz) by [/u/wezfurlong](https://www.reddit.com/u/wezfurlong) ([gist](https://gist.github.com/wez/b30683a4dfa329b86b9e0a2811a8c593))
 
-#### BlueMicro
+## BlueMicro
 
 This is a drop-in Pro Micro replacement that is compatible with Arduino nRF52 boards (it's NOT compatible with nRF51).
 BlueMicro is open source, official repositories are [BlueMicro_BLE] (firmware) and [NRF52-Board] (hardware).
