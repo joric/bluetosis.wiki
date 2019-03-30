@@ -1,15 +1,15 @@
 **Bluetosis firmware does NOT use QMK and does NOT support QMK features.**
 
-QMK firwmare has massive incompatibility issues with ICCARM (IAR) that can't be fixed with preprocessor.
-So it's either a fully-GCC setup (armgcc and maybe uVision Keil) or patching QMK
-(changes are small but I don't know if they ever get merged to the upstream).
-I've patched and compiled QMK for ICCARM but couldn't get correct keycodes so far.
-
 A separate QMK fork implementing nRF5x platform (GCC-only) is here (still in progress):
 
 * https://github.com/joric/qmk_firmware/commits/nrf52
 
 As soon as it runs on 16K QFAA nRF51 modules, Bluetosis will be deprecated.
+
+QMK firwmare has massive incompatibility issues with ICCARM (IAR) that can't be fixed with preprocessor.
+So it's either a fully-GCC setup (armgcc and maybe uVision Keil) or patching QMK
+(changes are small but I don't know if they ever get merged to the upstream).
+I've patched and compiled QMK for ICCARM but couldn't get correct keycodes so far.
 
 ### IAR incompatibility issues
 
