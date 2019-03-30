@@ -26,6 +26,8 @@ I've patched and compiled QMK for ICCARM but couldn't get correct keycodes so fa
 
 ### QMK embedding guide
 
+If you want to run TMK core on nRF51 you can try embedding it into your bluetooth firmware.
+
 * add `QMK_KEYBOARD_H="your_hardware_name.h"` to the preprocessor directives
 * add `#include "keyboard.h"`, add QMK paths (quantum/, tmk_core/common/, etc.)
 * implement `timer_read32()` if it's incompatible (e.g. use `app_timer_cnt_get` for nrf5x)
