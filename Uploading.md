@@ -47,6 +47,12 @@ arm-none-eabi-gdb --quiet --batch -ex "target extended-remote \\.\COM5" ^
 -ex "mon swdp_scan" -ex "att 1" –ex "load nrf51822_xxac.hex" –ex kill
 ```
 
+It's pretty convenient to use Bluepill board with Blackmagic firmware as a programmer and a debugger. It has built in UART (pin A3) on the second virtual COM port and occupies only one physical USB. The best Windows serial monitor is probably Putty with enabled local echo (for keymap testing).
+
+Flashing Bluepill board | Uploading firmware | Debugging firmware
+-|-|-
+![](https://i.imgur.com/sLyYM27.jpg)|![](https://i.imgur.com/Ikt8yZz.jpg)|![](https://i.imgur.com/KtkEpR9.jpg)
+
 ## Debugging
 
 Neither nRF51822 nor ST-Link V2 have SWO pin for printf
@@ -63,11 +69,3 @@ This firmware implements small drop-in logger that initializes and runs local UA
 
 There are no free broken out pins on Mitosis so you can just use pin 19 (bottom right key) as TX_PIN_NUMBER. Hook up a single UART RX pin at 115200 baud (currently pin 21, key S15 or S23, see [Hardware](https://github.com/joric/bluetosis/wiki/Hardware)).
 You will also need common GND and VCC to make it work. It doesn't really interfere much with the keyboard matrix so you can use any pin you want, just don't use the same pin for TX and RX to avoid feedback.
-
-### Blackmagic
-
-It's pretty convenient to use Bluepill board with Blackmagic firmware as a programmer and a debugger. It has built in UART (pin A3) on the second virtual COM port and occupies only one physical USB. The best Windows serial monitor is probably Putty with enabled local echo (for keymap testing).
-
-Flashing Bluepill board | Uploading firmware | Debugging firmware
--|-|-
-![](https://i.imgur.com/sLyYM27.jpg)|![](https://i.imgur.com/Ikt8yZz.jpg)|![](https://i.imgur.com/KtkEpR9.jpg)
