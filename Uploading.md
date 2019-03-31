@@ -68,7 +68,7 @@ so you have to use UART. You only need ONE pin to print debug messages.
 This firmware implements small drop-in logger that initializes and runs local UART. It redirects printf output to a given TX pin, which is pretty convenient and doesn't need much space (but you will be unable to see system messages).
 
 There are no free broken out pins on Mitosis so you can just use pin 19 (bottom right key) as TX_PIN_NUMBER. Hook up a single UART RX pin at 115200 baud (currently pin 21, key S15 or S23, see [Hardware](https://github.com/joric/bluetosis/wiki/Hardware)).
-You will also need common GND and VCC to make it work. It doesn't really interfere much with the keyboard matrix so you can use any pin you want, just don't use the same pin for TX and RX to avoid feedback.
+You will also need common GND and VCC to make it work. It doesn't really interfere much with the keyboard keys so you can use any pin you want, just don't use the same pin for TX and RX to avoid feedback.
 
 ### IAR
 
