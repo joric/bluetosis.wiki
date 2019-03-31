@@ -2,13 +2,6 @@ Copy this repository to the `nRF5_SDK_12/bluetosis` folder.
 
 Mind that symlink or junction won't work on Windows 10 for some reason (GCC Makefile error `... is a directory. stop`).
 
-### IAR
-
-Open .eww, hit Make, that's it.
-I'm using a single plate (reversed) version for
-the debug configuration (modules soldered to the top of the PCB),
-to build standard version remove `COMPILE_REVERSED` from defines.
-
 ### GCC
 
 Open `nRF5_SDK_12/components/toolchain/gcc/Makefile.posix` make sure that `GNU_INSTALL_ROOT := /usr/`, then:
@@ -32,6 +25,13 @@ You could also use Makefile defines:
 ```
 ASMFLAGS += -D__HEAP_SIZE=1024 -D__STACK_SIZE=1024
 ```
+
+### IAR
+
+Open .eww, hit Make, that's it.
+I'm using a single plate (reversed) version for
+the debug configuration (modules soldered to the top of the PCB),
+to build standard version remove `COMPILE_REVERSED` from defines.
 
 ### Firmware merging
 
