@@ -13,7 +13,7 @@ that have 32KB of RAM. I write and debug on YJ-14015 so it probably will work wi
 Battery life was not really tested but the keyboard turns completely off after a few minutes of inactivity
 and wakes up on hardware interrupt (any key) so it should be fine.
 
-This firmware does NOT support QMK. See [nRF52 QMK fork](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) for nRF5x-based keyboards. Fork that supports 16K modules ([here](https://github.com/joric/qmk_firmware/commits/nrf52) is still in progress).
+This firmware does NOT support QMK. See [nRF52 QMK fork](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) for nRF5x-based keyboards. Fork that supports 16K modules ([here](https://github.com/joric/qmk_firmware/commits/nrf52)) is still in progress.
 
 ## Useful links
 * [Reddit thread about Mitosis keyboard (archived)](https://www.reddit.com/r/MechanicalKeyboards/comments/66588f/wireless_split_qmk_mitosis/)
