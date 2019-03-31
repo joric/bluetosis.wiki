@@ -46,8 +46,6 @@ arm-none-eabi-gdb --quiet --batch -ex "target extended-remote \\.\COM5" ^
 -ex "mon swdp_scan" -ex "att 1" –ex "load nrf51822_xxac.hex" –ex kill
 ```
 
-It's pretty convenient to use Bluepill board with Blackmagic firmware both as a programmer and a debugger. It has built in UART (pin A3) on the second virtual COM port and occupies only one physical USB. The best Windows serial monitor is probably Putty with enabled local echo (for keymap testing).
-
 #### Flashing Bluepill board
 ![](https://i.imgur.com/sLyYM27.jpg)
 
@@ -56,6 +54,8 @@ It's pretty convenient to use Bluepill board with Blackmagic firmware both as a 
 
 #### Debugging firmware
 ![](https://i.imgur.com/KtkEpR9.jpg)
+
+It's pretty convenient to use Bluepill board with Blackmagic firmware both as a programmer and a debugger. It has built in UART (pin A3) on the second virtual COM port and occupies only one physical USB. The best Windows serial monitor is probably Putty with enabled local echo (for keymap testing).
 
 ## Debugging
 
