@@ -33,7 +33,7 @@ Pins that may be used for side autodetection:
 * Keyboard: $12.32 ($7 + $5.32) and I got enough PCBs to build 3 and they can reuse receiver.
 * Receiver: $7.84 ($3.50 + $1.80 + $2.54) firmware upgrade to ble and you wouldn't need it at all.
 
-So, about $12 for a single keyboard.
+So, about $12 for the whole keyboard.
 
 ## PCB Manufacturers
 
