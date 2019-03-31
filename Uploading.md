@@ -29,8 +29,7 @@ openocd -f interface/stlink-v2.cfg -f target/nrf51.cfg -c init ^
 
 ### Blackmagic (Preferred)
 
-The cheapest option for Blackmagic is Bluepill, [$1.80](https://www.aliexpress.com/item//32583160323.html) STM32 board (STM32F103C8T6)
-that you can use as an ST-Link V2 replacement. It creates two virtual ports via USB (GDB and UART for debugging) and does not use OpenOCD.
+The cheapest option for Blackmagic is Bluepill, [$1.80](https://www.aliexpress.com/item//32583160323.html) STM32 board (STM32F103C8T6). It creates two virtual ports via USB (GDB and UART for debugging) and does not use OpenOCD.
 
 You will need the following software:
 
