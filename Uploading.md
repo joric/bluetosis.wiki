@@ -59,13 +59,13 @@ Neither nRF51822 nor ST-Link V2 have SWO pin for printf
 ([there is no tracing hardware in the nRF51 series](https://devzone.nordicsemi.com/f/nordic-q-a/1875/nrf51822---debug-output-via-j-link-swo)),
 so you have to use UART. You only need ONE pin to print and read debug messages using UART (e.g. with Arduino IDE Serial Monitor).
 
-### IAR
-
-In IAR you can try using `NRF_LOG_ENABLED` and `NRF_LOG_USES_UART` in `sdk-config.h`. Note that built in debugging has its own pin settings in `sdk-config.h` (not `custom_board.h`). Sadly it does not work with GCC (probably not enough memory on 16K QFAA nRF51 modules).
-
 ### GCC
 
 This firmware implements small drop-in logger that initializes and runs local UART. It redirects printf output to a given TX pin, which is pretty convenient and doesn't need much space (but you will be unable to see system messages).
 
 There are no free broken out pins on Mitosis so you can just use pin 19 (bottom right key) as TX_PIN_NUMBER. Hook up a single UART RX pin at 115200 baud (currently pin 21, key S15 or S23, see [Hardware](https://github.com/joric/bluetosis/wiki/Hardware)).
 You will also need common GND and VCC to make it work. It doesn't really interfere much with the keyboard matrix so you can use any pin you want, just don't use the same pin for TX and RX to avoid feedback.
+
+### IAR
+
+In IAR you can try using `NRF_LOG_ENABLED` and `NRF_LOG_USES_UART` in `sdk-config.h`. Note that built in debugging has its own pin settings in `sdk-config.h` (not `custom_board.h`). Sadly it does not work with GCC (probably not enough memory on 16K QFAA nRF51 modules).
