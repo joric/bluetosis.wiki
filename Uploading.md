@@ -57,7 +57,7 @@ Flashing Bluepill board | Uploading firmware | Debugging firmware
 
 Neither nRF51822 nor ST-Link V2 have SWO pin for printf
 ([there is no tracing hardware in the nRF51 series](https://devzone.nordicsemi.com/f/nordic-q-a/1875/nrf51822---debug-output-via-j-link-swo)),
-so you have to use UART. You only need ONE pin to print debug messages via UART.
+so you have to use UART. You only need ONE pin to print and read debug messages.
 
 ### GCC
 
