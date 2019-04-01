@@ -55,7 +55,7 @@ arm-none-eabi-gdb --quiet --batch -ex "target extended-remote \\.\COM5" ^
 #### Debugging firmware
 ![](https://i.imgur.com/KtkEpR9.jpg)
 
-It's pretty convenient to use Bluepill board with Blackmagic firmware both as a programmer and a debugger. It has built in UART (pin A3) on the second virtual COM port and occupies only one physical USB. The best Windows serial monitor is probably Putty with enabled local echo (for keymap testing).
+It's pretty convenient to use Bluepill board with Blackmagic firmware both as a programmer and a debugger. It has built in UART (A2 - RX, A3 - TX - our debug pin) on the second virtual COM port and occupies only one physical USB. The best Windows serial monitor is probably Putty with enabled local echo (for keymap testing).
 
 ## Debugging
 
