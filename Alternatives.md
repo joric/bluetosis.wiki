@@ -31,7 +31,7 @@ BlueMicro is open source, official repositories are [BlueMicro_BLE] (firmware) a
 
 ## nRFMicro
 
-There's also nrfmicro, nRF52840-based board in development (nRF52840 also provides hardware USB support). It's supposed to work both with an Adafruit bootloader and a separate QMK platform for nRF52-based MCUs (could also work with nRF51-based boards, but it's very experimental).
+There's also nrfmicro, nRF52840-based dual-mode board in development (nRF52840 provides hardware USB support). It's supposed to work both with an Adafruit bootloader and a separate QMK platform for nRF52-based MCUs (could also work with nRF51-based boards, but it's very experimental).
 
 * https://github.com/joric/nrfmicro
 * https://github.com/joric/qmk_firmware/tree/nrf52
