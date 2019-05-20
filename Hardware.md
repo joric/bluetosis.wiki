@@ -15,6 +15,13 @@ Pins that may be used for side autodetection:
 * left-only pins: 16 (L_S16), 18 (L_S22)
 * right-only pins: 22 (R_S22), 25 (R_S16)
 
+### Number of keys
+
+There were speculations that Core 51822 has 32 GPIO pins available, so it's possible to make an Atreus62 without
+using a keyboard matrix. It is not true. GPIO 26/27 are shared by the 32kHz crystal
+and [there are only 31 GPIOs hence PIN31 is not existing](https://devzone.nordicsemi.com/f/nordic-q-a/5674/pin-31-interrupt). So you could only have 29 keys
+on each side (58 total) if you manage to layout them without crossing.
+
 ## Bill of Materials
 
 * [ST-LINK/V2](http://www.ebay.com/itm/331803020521): $2.54, had in stock (you can also use [$1.80](https://www.aliexpress.com/item//32583160323.html) STM32 board [instead](https://gojimmypi.blogspot.com/2017/07/BluePill-STM32F103-to-BlackMagic-Probe.html)).
