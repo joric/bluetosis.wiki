@@ -17,8 +17,8 @@ I've patched and compiled QMK for ICCARM but couldn't get correct keycodes so fa
 * GCC-specific switch case ranges (`case A ... Z`, ), should use `if` and `else`
 * GCC-specific `__attribute__` keyword, e.g. `__attribute__ ((weak))`, should use `__WEAK` define
 * Inplace initializations (`#define MACRO(...) ({static const macro_t __m[]; PROGMEM={__VA_ARGS__}; &__m[0]})`)
-* Lots of GCC-specific code overall, use `#ifdef __ICCARM__` for IAR-specific code
 * Hardware defines, use dummy Atmel-specific variables and functions `PORTF`, `PORTD`, etc.
+* Lots of GCC-specific code overall, use `#ifdef __ICCARM__` for IAR-specific code
 
 ### QMK embedding guide
 
