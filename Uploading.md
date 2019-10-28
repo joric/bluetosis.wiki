@@ -36,7 +36,7 @@ The cheapest option for Blackmagic is Bluepill, [$1.58](https://www.aliexpress.c
 You will need the following software:
 
 * [STM32 Flash loader demonstrator](https://www.st.com/en/development-tools/flasher-stm32.html) (stock STM32 firmware flasher)
-* [Blackmagic](https://github.com/blacksphere/blackmagic) firmware (namely `[blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin)`, built with `make PROBE_HOST=stlink`)
+* [Blackmagic](https://github.com/blacksphere/blackmagic) firmware (namely [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin), built with `make PROBE_HOST=stlink`)
 * [arm-none-eabi-gdb](https://developer.arm.com/tools-and-software/open-source-software/gnu-toolchain/gnu-rm/downloads) (I use one from the gnu-rm toolchain)
 
 To flash the STM32 board, you will need an UART adapter. Set jumpers to bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0), hook up UART (A9 - RX, A10 - TX), open `blackmagic.bin` in Demonstrator GUI, force select 128K device, offset 0x08002000, hit Flash, unplug UART adapter, set jumpers back, plug in USB and update USB drivers with libusb from Zadig.
