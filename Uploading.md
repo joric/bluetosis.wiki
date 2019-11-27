@@ -29,7 +29,7 @@ openocd -f interface/stlink-v2.cfg -f target/nrf51.cfg -c init ^
 
 ```
 
-### Blackmagic (Preferred)
+### Blackmagic
 
 The cheapest option for Blackmagic is Bluepill, [$1.58](https://www.aliexpress.com/item//32583160323.html) STM32 board (STM32F103C8T6). It creates two virtual ports via USB (GDB and UART for debugging) and does not use OpenOCD. You will also need [$0.98](https://www.aliexpress.com/item//32650897782.html) UART TTL Module to flash it.
 
