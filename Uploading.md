@@ -49,11 +49,13 @@ py stm32loader.py -p \\.\COM5  -e -w -v ../blackmagic_dfu.bin # considering COM5
 dfu-util -d 1d50:6018,:6017 -s 0x08002000:leave -D blackmagic.bin # flash firmware
 ```
 ### Demonstrator GUI
-Flash blackmagic_dfu.bin at default offset with erase all option then flash blackmagic.bin at 0x08002000 with Erase necessary pages option. The blackmagic.bin needs to be stripped to 64k if it's not you could try force selecting 128K device but it doesn't work on later revisions.
+Flash blackmagic_dfu.bin at default offset with erase all option then flash blackmagic.bin at 0x08002000 with Erase necessary pages option. The blackmagic.bin needs to be stripped to 64k if it's not you could try force selecting 128K device but it doesn't work on later revisions. Then Unplug UART adapter, set jumpers back, plug in USB and update USB drivers with libusb from Zadig.
 
 **WARNING** Apparently new Bluepill revisions have a problem with R3 resistor being 100K instead of 10K preventing BOOT0 mode. See [#13](https://github.com/joric/bluetosis/issues/13).
 
-Unplug UART adapter, set jumpers back, plug in USB and update USB drivers with libusb from Zadig. To flash nRF module, hook it up to the STM32 board (A5 - SWCLK, B14 - SWDIO, GND - GND, 3.3V - VCC) and run this batch (considering COM5 is the first virtual port):
+### Flashing nRF firmware
+
+To flash nRF module, hook it up to the STM32 board (A5 - SWCLK, B14 - SWDIO, GND - GND, 3.3V - VCC) and run this batch (considering COM5 is the first virtual port):
 
 ```
 arm-none-eabi-gdb --quiet --batch -ex "target extended-remote \\.\COM5" ^
