@@ -38,7 +38,7 @@ You will need the following software:
 * [STM32 Flash loader demonstrator](https://www.st.com/en/development-tools/flasher-stm32.html) (stock STM32 firmware flasher)
 * [Blackmagic](https://github.com/blacksphere/blackmagic) firmware (namely [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin), built with `make PROBE_HOST=stlink`)
 * [arm-none-eabi-gdb](https://developer.arm.com/tools-and-software/open-source-software/gnu-toolchain/gnu-rm/downloads) (I use one from the gnu-rm toolchain)
-* [blackmagic_dfu.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic_dfu.bin)
+* [blackmagic_dfu.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic_dfu.bin) (blackmagic bootloader)
 * [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin) (stripped down to 57kb as written [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/), only stm32f1 and nrf5x supported)
 
 To flash the STM32 board, you will need an UART adapter. Set jumpers to bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0), hook up UART (A9 - RX, A10 - TX). You can use either stm32loader with dfu-util or Demonstrator GUI (windows only).
