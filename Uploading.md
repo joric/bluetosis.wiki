@@ -33,9 +33,10 @@ openocd -f interface/stlink-v2.cfg -f target/nrf51.cfg -c init ^
 
 The cheapest option for Blackmagic is Bluepill, [$1.58](https://www.aliexpress.com/item//32583160323.html) STM32 board (STM32F103C8T6). It creates two virtual ports via USB (GDB and UART for debugging) and does not use OpenOCD. You will also need [$0.98](https://www.aliexpress.com/item//32650897782.html) UART TTL Module to flash it.
 
-* [Blackmagic](https://github.com/blacksphere/blackmagic) firmware (namely [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin), built with `make PROBE_HOST=stlink`)
 * [blackmagic_dfu.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic_dfu.bin) (blackmagic bootloader)
 * [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin) (stripped down to 57kb as written [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/), only stm32f1 and nrf5x supported)
+* [Blackmagic](https://github.com/blacksphere/blackmagic) source code, build with `make PROBE_HOST=stlink`.
+
 
 Hook an UART adapter first (A9 - RX, A10 - TX).  Set Bluepill jumpers to bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0). You can use either stm32loader with dfu-util or Demonstrator GUI (windows only).
 
