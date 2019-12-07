@@ -37,8 +37,7 @@ The cheapest option for Blackmagic is Bluepill, [$1.58](https://www.aliexpress.c
 * [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin) (stripped down to 57kb as written [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/), only stm32f1 and nrf5x supported)
 * [Blackmagic repository](https://github.com/blacksphere/blackmagic) (source code, build with `make PROBE_HOST=stlink`)
 
-
-Hook an UART adapter first (A9 - RX, A10 - TX).  Set Bluepill jumpers to bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0). You can use either stm32loader with dfu-util or Demonstrator GUI (windows only).
+Hook an UART adapter first (A9 - RX, A10 - TX).  Set Bluepill jumpers to bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0). You can use either stm32loader with dfu-util or Demonstrator GUI (windows only). Then unplug UART adapter, set jumpers back, plug in USB and update USB drivers with libusb from Zadig.
 
 ### STM32Loader with dfu-util
 
@@ -56,8 +55,6 @@ dfu-util -d 1d50:6018,:6017 -s 0x08002000:leave -D blackmagic.bin # flash firmwa
 Flash blackmagic_dfu.bin at default offset with "Erase all" option then flash blackmagic.bin at 0x08002000 with "Erase necessary pages" option. The blackmagic.bin needs to be stripped to 64k as written [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/), or you could try force selecting 128K device (doesn't always work). 
 
 **WARNING** Apparently new Bluepill revisions have a problem with R3 resistor being 100K instead of 10K preventing BOOT0 mode. See [#13](https://github.com/joric/bluetosis/issues/13).
-
-Then unplug UART adapter, set jumpers back, plug in USB and update USB drivers with libusb from Zadig.
 
 ### Flashing nRF firmware
 
