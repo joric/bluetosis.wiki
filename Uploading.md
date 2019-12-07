@@ -45,8 +45,8 @@ To flash the STM32 board, you will need an UART adapter. Set jumpers to bootload
 
 ### STM32Loader with dfu-util
 ```
-py stm32loader.py -p \\.\COM5  -e -w -v ../blackmagic_dfu.bin
-dfu-util -d 1d50:6018,:6017 -s 0x08002000:leave -D blackmagic.bin
+py stm32loader.py -p \\.\COM5  -e -w -v ../blackmagic_dfu.bin # flash bootloader, considering COM5 is UART
+dfu-util -d 1d50:6018,:6017 -s 0x08002000:leave -D blackmagic.bin # flash firmware
 ```
 ### Demonstrator GUI
 Flash blackmagic_dfu.bin at default offset with erase all option then flash blackmagic.bin at 0x08002000 with Erase necessary pages option. The blackmagic.bin needs to be stripped to 64k if it's not you could try force selecting 128K device but it doesn't work on later revisions.
