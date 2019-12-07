@@ -35,7 +35,7 @@ The cheapest option for Blackmagic is Bluepill, [$1.58](https://www.aliexpress.c
 
 * [blackmagic_dfu.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic_dfu.bin) (blackmagic bootloader)
 * [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin) (stripped down to 57kb as written [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/), only stm32f1 and nrf5x supported)
-* [Blackmagic github](https://github.com/blacksphere/blackmagic) (source code, build with `make PROBE_HOST=stlink`)
+* [Blackmagic repository](https://github.com/blacksphere/blackmagic) (source code, build with `make PROBE_HOST=stlink`)
 
 
 Hook an UART adapter first (A9 - RX, A10 - TX).  Set Bluepill jumpers to bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0). You can use either stm32loader with dfu-util or Demonstrator GUI (windows only).
