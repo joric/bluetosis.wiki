@@ -7,7 +7,7 @@ It's enough to flash softdevice just once (it never changes and adresses do not 
 
 ## SWD Programmers
 
-You may use either ST-Link V2 or BluePill-based DIY Blackmagic programmer (the latter is more convenient)
+You may use either ST-Link V2 or BluePill with Blackmagic firmware (the latter is more advanced)
 
 ### ST-LINK/V2
 
