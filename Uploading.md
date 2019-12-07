@@ -38,8 +38,20 @@ You will need the following software:
 * [STM32 Flash loader demonstrator](https://www.st.com/en/development-tools/flasher-stm32.html) (stock STM32 firmware flasher)
 * [Blackmagic](https://github.com/blacksphere/blackmagic) firmware (namely [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin), built with `make PROBE_HOST=stlink`)
 * [arm-none-eabi-gdb](https://developer.arm.com/tools-and-software/open-source-software/gnu-toolchain/gnu-rm/downloads) (I use one from the gnu-rm toolchain)
+* [blackmagic_dfu.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic_dfu.bin)
+* [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin) (stripped down to 57kb as written [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/), only stm32f1 and nrf5x supported)
 
-To flash the STM32 board, you will need an UART adapter. Set jumpers to bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0), hook up UART (A9 - RX, A10 - TX), open Demonstrator GUI, Next, Next, force select 128K device, Next, Download from file [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin), offset (h) 0x08002000, Next, unplug UART adapter, set jumpers back, plug in USB and update USB drivers with libusb from Zadig.
+To flash the STM32 board, you will need an UART adapter. Set jumpers to bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0), hook up UART (A9 - RX, A10 - TX).
+
+You can use either stm32loader with dfu-util or Demonstrator GUI (windows only).
+
+### STM32Loader with dfu-util
+```
+py stm32loader.py -p \\.\COM5  -e -w -v ../blackmagic_dfu.bin
+dfu-util -d 1d50:6018,:6017 -s 0x08002000:leave -D blackmagic.bin
+```
+### Demonstrator GUI
+Open Demonstrator GUI, Next, Next, force select 128K device, Next, Download from file [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin), offset (h) 0x08002000, Next, unplug UART adapter, set jumpers back, plug in USB and update USB drivers with libusb from Zadig.
 
 **WARNING** Apparently new Bluepill revisions have a problem with R3 resistor being 100K instead of 10K preventing BOOT0 mode. See [#13](https://github.com/joric/bluetosis/issues/13).
 
@@ -77,3 +89,7 @@ In IAR you can try using `NRF_LOG_ENABLED` and `NRF_LOG_USES_UART` in `sdk-confi
 
 #### Debugging firmware
 ![](https://i.imgur.com/KtkEpR9.jpg)
+
+## References
+* https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/
+* https://habr.com/ru/post/406281/
