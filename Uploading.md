@@ -43,7 +43,7 @@ Hook an UART adapter first (A9 - RX, A10 - TX).  Set Bluepill jumpers to bootloa
 
 You can use either stm32loader with dfu-util or Demonstrator GUI (windows only). After flashing unplug UART adapter, set jumpers back, plug in USB and update USB drivers with libusb from Zadig.
 
-### STM32Loader with dfu-util
+#### STM32Loader with dfu-util
 
 * https://github.com/jsnyder/stm32loader
 * https://sourceforge.net/projects/dfu-util/
@@ -52,7 +52,7 @@ You can use either stm32loader with dfu-util or Demonstrator GUI (windows only).
 stm32loader.py -p \\.\COM5  -e -w -v ../blackmagic_dfu.bin # considering COM5 is UART
 dfu-util -d 1d50:6018,:6017 -s 0x08002000:leave -D blackmagic.bin # flash firmware
 ```
-### Demonstrator GUI
+#### Demonstrator GUI
 
 * [STM32 Flash loader demonstrator](https://www.st.com/en/development-tools/flasher-stm32.html) (stock STM32 firmware flasher)
 
