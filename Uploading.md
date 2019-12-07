@@ -41,9 +41,7 @@ You will need the following software:
 * [blackmagic_dfu.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic_dfu.bin)
 * [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin) (stripped down to 57kb as written [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/), only stm32f1 and nrf5x supported)
 
-To flash the STM32 board, you will need an UART adapter. Set jumpers to bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0), hook up UART (A9 - RX, A10 - TX).
-
-You can use either stm32loader with dfu-util or Demonstrator GUI (windows only).
+To flash the STM32 board, you will need an UART adapter. Set jumpers to bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0), hook up UART (A9 - RX, A10 - TX). You can use either stm32loader with dfu-util or Demonstrator GUI (windows only).
 
 ### STM32Loader with dfu-util
 ```
@@ -51,11 +49,11 @@ py stm32loader.py -p \\.\COM5  -e -w -v ../blackmagic_dfu.bin
 dfu-util -d 1d50:6018,:6017 -s 0x08002000:leave -D blackmagic.bin
 ```
 ### Demonstrator GUI
-Open Demonstrator GUI, Next, Next, force select 128K device, Next, Download from file [blackmagic.bin](https://github.com/joric/bluetosis/releases/download/0.0.2/blackmagic.bin), offset (h) 0x08002000, Next, unplug UART adapter, set jumpers back, plug in USB and update USB drivers with libusb from Zadig.
+Flash blackmagic_dfu.bin at default offset with erase all option then flash blackmagic.bin at 0x08002000 with Erase necessary pages option. The blackmagic.bin needs to be stripped to 64k if it's not you could try force selecting 128K device but it doesn't work on later revisions.
 
 **WARNING** Apparently new Bluepill revisions have a problem with R3 resistor being 100K instead of 10K preventing BOOT0 mode. See [#13](https://github.com/joric/bluetosis/issues/13).
 
-To flash nRF module, hook it up to the STM32 board (A5 - SWCLK, B14 - SWDIO, GND - GND, 3.3V - VCC) and run this batch (considering COM5 is the first virtual port):
+Unplug UART adapter, set jumpers back, plug in USB and update USB drivers with libusb from Zadig. To flash nRF module, hook it up to the STM32 board (A5 - SWCLK, B14 - SWDIO, GND - GND, 3.3V - VCC) and run this batch (considering COM5 is the first virtual port):
 
 ```
 arm-none-eabi-gdb --quiet --batch -ex "target extended-remote \\.\COM5" ^
