@@ -49,7 +49,7 @@ py stm32loader.py -p \\.\COM5  -e -w -v ../blackmagic_dfu.bin # considering COM5
 dfu-util -d 1d50:6018,:6017 -s 0x08002000:leave -D blackmagic.bin # flash firmware
 ```
 ### Demonstrator GUI
-Flash blackmagic_dfu.bin at default offset with "Erase all" option then flash blackmagic.bin at 0x08002000 with "Erase necessary pages" option. The blackmagic.bin needs to be stripped to 64k, or you could try force selecting 128K device. 
+Flash blackmagic_dfu.bin at default offset with "Erase all" option then flash blackmagic.bin at 0x08002000 with "Erase necessary pages" option. The blackmagic.bin needs to be stripped to 64k as written [here](https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/), or you could try force selecting 128K device (doesn't always work). 
 
 **WARNING** Apparently new Bluepill revisions have a problem with R3 resistor being 100K instead of 10K preventing BOOT0 mode. See [#13](https://github.com/joric/bluetosis/issues/13).
 
