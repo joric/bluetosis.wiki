@@ -46,7 +46,7 @@ You can use either stm32loader with dfu-util or Demonstrator GUI (windows only).
 #### STM32Loader with dfu-util
 
 * https://github.com/jsnyder/stm32loader
-* https://sourceforge.net/projects/dfu-util/
+* https://sourceforge.net/projects/dfu-util
 
 ```
 stm32loader.py -p \\.\COM5  -e -w -v ../blackmagic_dfu.bin # considering COM5 is UART
