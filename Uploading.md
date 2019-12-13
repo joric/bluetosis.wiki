@@ -50,6 +50,8 @@ You can use either stm32loader with dfu-util or Demonstrator GUI (windows only).
 
 ```
 stm32loader.py -p \\.\COM5  -e -w -v ../blackmagic_dfu.bin # considering COM5 is UART
+```
+```
 dfu-util -d 1d50:6018,:6017 -s 0x08002000:leave -D blackmagic.bin # flash firmware
 ```
 #### Demonstrator GUI
