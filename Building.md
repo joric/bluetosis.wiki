@@ -1,4 +1,4 @@
-Copy this repository to the `nRF5_SDK_12/bluetosis` folder.
+Put this repository to the `nRF5_SDK_12/bluetosis` folder (`nRF5_SDK_12/bluetosis/firmware` and so on).
 
 Mind that symlink or junction won't work on Windows 10 for some reason (GCC Makefile error `... is a directory. stop`).
 
