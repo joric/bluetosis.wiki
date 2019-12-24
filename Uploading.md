@@ -39,6 +39,8 @@ The cheapest option for Blackmagic is Bluepill, [$1.58](https://www.aliexpress.c
 
 Hook an UART adapter first (A9 - RX, A10 - TX).  Set Bluepill jumpers to bootloader mode (BOOT0 jumper=1, BOOT1 jumper=0). 
 
+![](https://i.imgur.com/ds9N8w1.jpg)
+
 **WARNING** If device is not recognized that's because new Bluepill revisions have wrong R3 resistor (100K instead of 10K), preventing BOOT0 mode. See [#13](https://github.com/joric/bluetosis/issues/13).
 
 You can use either stm32loader with dfu-util or Demonstrator GUI (windows only). After flashing unplug UART adapter, set jumpers back, plug in USB and update USB drivers with libusb from Zadig.
@@ -88,9 +90,6 @@ You will also need common GND and VCC to make it work. It doesn't really interfe
 ### IAR
 
 In IAR you can try using `NRF_LOG_ENABLED` and `NRF_LOG_USES_UART` in `sdk-config.h`. Note that built in debugging has its own pin settings in `sdk-config.h` (not `custom_board.h`). Sadly it does not work with GCC (probably not enough memory on 16K QFAA nRF51 modules).
-
-#### Flashing Bluepill board
-![](https://i.imgur.com/sLyYM27.jpg)
 
 #### Uploading firmware
 ![](https://i.imgur.com/Ikt8yZz.jpg)
