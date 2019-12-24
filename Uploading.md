@@ -72,6 +72,8 @@ arm-none-eabi-gdb --quiet --batch -ex "target extended-remote \\.\COM5" ^
 -ex "mon swdp_scan" -ex "att 1" –ex "load nrf51822_xxac.hex" –ex kill
 ```
 
+![Uploading firmware](https://i.imgur.com/Ikt8yZz.jpg)
+
 ## Debugging
 
 Neither nRF51822 nor ST-Link V2 have SWO pin for printf
@@ -91,11 +93,7 @@ You will also need common GND and VCC to make it work. It doesn't really interfe
 
 In IAR you can try using `NRF_LOG_ENABLED` and `NRF_LOG_USES_UART` in `sdk-config.h`. Note that built in debugging has its own pin settings in `sdk-config.h` (not `custom_board.h`). Sadly it does not work with GCC (probably not enough memory on 16K QFAA nRF51 modules).
 
-#### Uploading firmware
-![](https://i.imgur.com/Ikt8yZz.jpg)
-
-#### Debugging firmware
-![](https://i.imgur.com/KtkEpR9.jpg)
+![Debugging firmware](https://i.imgur.com/KtkEpR9.jpg)
 
 ## References
 * https://primalcortex.wordpress.com/2017/06/13/building-a-black-magic-debug-probe/
