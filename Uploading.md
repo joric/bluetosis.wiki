@@ -11,6 +11,8 @@ You may use either ST-Link V2 or BluePill with Blackmagic firmware (the latter i
 
 ### ST-LINK/V2
 
+![](https://i.imgur.com/WUCKbaS.png)
+
 You can purchase the ST-LINK/V2 programmer for [$1.39](https://www.aliexpress.com/item/2022854051.html) on Aliexpress.
 
 You will need the following software:
