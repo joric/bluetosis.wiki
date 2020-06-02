@@ -10,6 +10,11 @@ Security is still limited to hardcoded 32-bit Gazell channel numbers (0x01020304
 Mitosis firmware runs on nRF51822 QFAA modules (YJ-14015) that have 16KB of RAM and QFAC modules (Core51822)
 that have 32KB of RAM. I write and debug on YJ-14015 so it probably will work with the other cheap modules as well.
 
+Name | MCU | Flash | Ram
+---|---|---|---
+YJ-14015 | nRF51822 QFAA | 128KB | 16KB
+Core51822| nRF51822 QFAC | 256KB | 32KB
+
 Battery life was not really tested but the keyboard turns completely off after a few minutes of inactivity
 and wakes up on hardware interrupt (any key) so it should be fine.
 
