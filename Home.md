@@ -4,7 +4,7 @@ People usually want [[Uploading]] article first (there are also other articles i
 
 **This firmware is for the right half of the Mitosis keyboard, left half should be held intact.**
 
-Right half runs both Bluetooth client and Gazell host, left half runs [stock mitosis firmware](https://github.com/reversebias/mitosis)) by reversebias.
+Right half runs both Bluetooth client and Gazell host, left half runs [stock mitosis firmware](https://github.com/reversebias/mitosis) by reversebias.
 
 ## Disclaimer
 
