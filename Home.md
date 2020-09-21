@@ -2,6 +2,10 @@ Welcome to the Bluetosis wiki!
 
 People usually want [[Uploading]] article first (there are also other articles in the sidebar).
 
+**All fimware updates and softdevice go for the right half of the Mitosis keyboard, left half should be held intact**
+
+Right half runs both Bluetooth client and Gazell host, left half runs stock mitosis [firmware by reversebias](https://github.com/reversebias/mitosis).
+
 ## Disclaimer
 
 Security is still limited to hardcoded 32-bit Gazell channel numbers (0x01020304 and 0x05060708, please change them in the code).
