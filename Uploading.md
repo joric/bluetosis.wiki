@@ -86,14 +86,14 @@ so you have to use UART. You only need ONE pin to print debug messages.
 
 It's pretty convenient to use Bluepill board with Blackmagic firmware both as a programmer and a debugger. It has built in UART (A2 - RX, A3 - TX - our debug pin) on the second virtual COM port and occupies only one physical USB. The best Windows serial monitor is probably Putty with enabled local echo (for keymap testing).
 
-### GCC
+### GCC compiler
 
 This firmware implements small drop-in logger that initializes and runs local UART. It redirects printf output to a given TX pin and doesn't need much space (but you will be unable to see system messages).
 
 There are no free broken out pins on Mitosis so you can just use pin 19 (bottom right key) as TX_PIN_NUMBER. Hook up a single UART RX pin at 115200 baud (currently pin 21, key S15 or S23, see [Hardware](https://github.com/joric/bluetosis/wiki/Hardware)).
 You will also need common GND and VCC to make it work. It doesn't really interfere much with the keyboard keys so you can use any pin you want, just don't use the same pin for TX and RX to avoid feedback.
 
-### IAR
+### IAR compiler
 
 In IAR you can try using `NRF_LOG_ENABLED` and `NRF_LOG_USES_UART` in `sdk-config.h`. Note that built in debugging has its own pin settings in `sdk-config.h` (not `custom_board.h`). Sadly it does not work with GCC (probably not enough memory on 16K QFAA nRF51 modules).
 
