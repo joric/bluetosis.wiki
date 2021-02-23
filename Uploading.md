@@ -9,6 +9,8 @@ It's enough to flash softdevice just once (it never changes and adresses do not 
 
 You may use either ST-Link V2 or BluePill with Blackmagic firmware (the latter is more advanced)
 
+Also check out the nRFMicro bootloader article here: https://github.com/joric/nrfmicro/wiki/Bootloader
+
 ### ST-LINK/V2
 
 ![](https://i.imgur.com/WUCKbaS.png)
