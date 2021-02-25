@@ -4,8 +4,8 @@ People usually want [[Uploading]] article first (there are also other articles i
 
 **This firmware is for the right half of the Mitosis keyboard, there's no bluetosis firmware for the left half**.
 
-* Right half runs Bluetosis (it's both bluetooth client and gazell host)
 * Left half runs [stock mitosis firmware](https://github.com/reversebias/mitosis) by reversebias (as on the original Mitosis)
+* Right half runs Bluetosis and communicates with the left half (it's both bluetooth client and gazell host)
 
 ## Disclaimer
 
