@@ -67,7 +67,7 @@ Flash blackmagic_dfu.bin at offset 0x08000000 with "Erase all" option then flash
 
 ### Flashing nRF firmware
 
-* [arm-none-eabi-gdb](https://developer.arm.com/tools-and-software/open-source-software/gnu-toolchain/gnu-rm/downloads) (I use one from the gnu-rm toolchain)
+* [arm-none-eabi-gdb](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm) (I use one from the gnu-rm toolchain)
 
 To flash nRF module, hook it up to the STM32 board (A5 - SWCLK, B14 - SWDIO, GND - GND, 3.3V - VCC) and run this batch (considering COM5 is the first virtual port):
 
