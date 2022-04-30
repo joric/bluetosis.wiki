@@ -19,7 +19,7 @@ Core51822| nRF51822 QFAC | 256KB | 32KB
 Battery life was not really tested but the keyboard turns completely off after a few minutes of inactivity
 and wakes up on hardware interrupt (any key) so it should be fine.
 
-This firmware does NOT support QMK. See [nRF52 QMK fork](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) for nRF5x-based keyboards. Another [fork](https://github.com/joric/qmk_firmware/commits/nrf52) that supports 16K nRF51-based modules is still in progress. [BlueMicro_BLE](https://github.com/jpconstantineau/BlueMicro_BLE) firmware uses 128-bit UUID and BLEUart instead of Gazell, but it does not support nRF51822 at all.
+This firmware does NOT support QMK. See [nRF52 QMK fork](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) for nRF5x-based keyboards. Another [fork](https://github.com/joric/qmk_firmware/commits/nrf52) that supports 16K nRF51-based modules is still in progress. [BlueMicro_BLE](https://github.com/jpconstantineau/BlueMicro_BLE) firmware uses 128-bit UUID and BLEUart instead of Gazell, but it does not support nRF51822 at all, it's nRF52833 and nRF52840 only, those MCUs are very different internally.
 
 ## Useful links
 * [Reddit thread about Mitosis keyboard (archived)](https://www.reddit.com/r/MechanicalKeyboards/comments/66588f/wireless_split_qmk_mitosis/)
