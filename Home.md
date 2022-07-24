@@ -4,7 +4,7 @@ People usually want [[Uploading]] article first (there are also other articles i
 
 **This firmware is for the right half of the Mitosis keyboard, there's no bluetosis firmware for the left half**. Left half runs [stock mitosis firmware](https://github.com/reversebias/mitosis) by reversebias (as on the original Mitosis).
 
-Please note this is proof of concept firmware, it not stable it's not functional it eats battery and nobody uses it. Try ZMK/nRF5840 projects if you want something usable.
+Please note this is proof of concept firmware, it not stable it's not functional it eats battery and nobody supports/fixes it. Try ZMK/nRF5840 projects if you want something usable.
 
 ## Disclaimer
 
