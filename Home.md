@@ -24,6 +24,8 @@ and wakes up on hardware interrupt (any key) so it should be fine.
 This firmware does NOT support QMK. See [nRF52 QMK fork](https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52) for nRF5x-based keyboards. Another [fork](https://github.com/joric/qmk_firmware/commits/nrf52) that supports 16K nRF51-based modules is still in progress. [BlueMicro_BLE](https://github.com/jpconstantineau/BlueMicro_BLE) firmware uses 128-bit UUID and BLEUart instead of Gazell, but it does not support nRF51822 at all, it's nRF52833 and nRF52840 only, those MCUs are very different internally.
 
 ## Useful links
+* https://github.com/reversebias/mitosis (Stock Mitosis firmware)
+* https://github.com/reversebias/mitosis/pull/7 (YJ-14015 support)
 * [Reddit thread about Mitosis keyboard (archived)](https://www.reddit.com/r/MechanicalKeyboards/comments/66588f/wireless_split_qmk_mitosis/)
 * [Mitosis Bluetooth firmware for SDK 11 (deprecated)](https://github.com/joric/mitosis/tree/devel/mitosis-bluetooth)
 * [Reddit thread about Bluetosis](https://redd.it/91s4pu)
