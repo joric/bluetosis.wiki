@@ -6,6 +6,8 @@ People usually want [[Uploading]] article first (there are also other articles i
 
 Please note this is proof of concept firmware, it not stable it's not functional it eats battery and nobody supports/fixes it. Try ZMK/nRF5840 projects if you want something usable.
 
+![](https://repository-images.githubusercontent.com/144367289/d28ddb00-1761-11ea-96f8-3e8996c8989d)
+
 ## Disclaimer
 
 Security is still limited to hardcoded 32-bit Gazell channel numbers (0x01020304 and 0x05060708, please change them in the code).
